@@ -1,6 +1,6 @@
 # EPICs : Contrôle du Robot
 
-L’EPIC « Contrôle du robot » donne l’accès aux différentes modes de fonctionnement du robot d’inspection. Ces différents modes lui permettent de faire des inspections en autonomie, suivre un itinéraire ou le contrôler à distance. Une inspection représente le parcours que le robot va effectuer pour collecter une série de données.
+L’EPIC « Contrôle du robot » donne l’accès aux différentes modes de fonctionnement du robot d’inspection. Ces différents modes lui permettent de faire des inspections en autonomie, suivre un itinéraire ou le contrôler à distance. Une inspection représente le parcours que le robot va effectuer pour collecter une série de données. Ces données sont notamment des coordonnés, et à chacune, le robot mesure la température de l'environnement tout en analysant la présence d'obstacles, tels que des murs, dans sa trajectoire. En fonction des résultats, il ajuste son itinéraire pour éviter toute collision et poursuivre son inspection de manière optimale.
 
 ## Modes d'inspection proposés :
 
