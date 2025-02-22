@@ -17,9 +17,9 @@
 
 **Critères d'acceptation :**  
 - Le robot doit pouvoir naviguer et éviter les obstacles de manière autonome.  
-- Il doit effectuer des analyses de l’environnement (température, humidité, vibrations, etc.).  
+- Il doit effectuer des analyses de l’environnement (température, humidité, etc.).  
 - Une cartographie préalable est requise pour garantir une inspection efficace.  
-- L'utilisateur doit pouvoir suivre l'avancement de l'inspection via l'interface web.  
+- L'opérateur doit pouvoir suivre l'avancement de l'inspection via l'interface web.  
 
 ---
 
@@ -29,9 +29,9 @@
 **afin de** garantir l’inspection de zones spécifiques selon mes priorités.  
 
 **Critères d'acceptation :**  
-- L'utilisateur doit pouvoir tracer un itinéraire sur une carte via l'interface web.  
+- L'Opérateur doit pouvoir tracer un itinéraire sur une carte via l'interface web.  
 - Le robot doit suivre l’itinéraire défini en respectant les points de passage.  
-- L'utilisateur doit pouvoir ajuster l'itinéraire en fonction des conditions de l’environnement.  
+- L'Opérateur doit pouvoir ajuster l'itinéraire en fonction des conditions de l’environnement.  
 - Le robot doit collecter et transmettre des données tout au long de son parcours.  
 
 ---
@@ -42,9 +42,9 @@
 **afin de** réaliser une inspection en temps réel et réagir immédiatement en fonction des données observées.  
 
 **Critères d'acceptation :**  
-- L'utilisateur doit pouvoir déplacer le robot en temps réel via une interface web.  
+- L'Operateur doit pouvoir déplacer le robot en temps réel via une interface web.  
 - Une vue en direct de l’environnement via caméra et capteurs doit être disponible.  
-- L’utilisateur doit pouvoir déclencher des actions spécifiques (analyse de substances, mesures précises, etc.).  
+- L’Operateur doit pouvoir déclencher des actions spécifiques (analyse de substances, mesures précises, etc.).  
 - Une faible latence est requise pour assurer une réactivité optimale.  
 
 ---
@@ -57,4 +57,4 @@
 **Critères d'acceptation :**  
 - L’interface web doit afficher en temps réel les données du robot.  
 - Des notifications doivent être envoyées en cas de problème détecté.  
-- L'utilisateur doit pouvoir intervenir à distance en cas d’anomalie critique.  
+- L'operateur doit pouvoir intervenir à distance en cas d’anomalie critique.  
