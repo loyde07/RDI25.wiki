@@ -31,13 +31,13 @@
 **Critères d'acceptation :**  
 - L'Opérateur doit pouvoir tracer un itinéraire sur une carte via l'interface web.  
 - Le robot doit suivre l’itinéraire défini en respectant les points de passage.  
-- L'Opérateur doit pouvoir ajuster l'itinéraire en fonction des conditions de l’environnement.  
+- L'Opérateur doit pouvoir ajuster l'itinéraire en fonction des conditions de l’environnement(obstacle sur la trajectoire, empêchant l'accès à la zone).  
 - Le robot doit collecter et transmettre des données tout au long de son parcours.  
 
 ---
 
 ### User Story 4 : Contrôle à distance du robot  
-**En tant qu'** opérateur,  
+**En tant qu'**opérateur,  
 **je veux** pouvoir contrôler le robot à distance via une interface web  
 **afin de** réaliser une inspection en temps réel et réagir immédiatement en fonction des données observées.  
 
