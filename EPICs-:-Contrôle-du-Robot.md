@@ -5,7 +5,8 @@ L’EPIC « Contrôle du robot » donne l’accès aux différentes modes de fon
 ## Modes d'inspection proposés :
 
 ### 1. Mode d'autonomie totale :
-- **Description** : Le robot fonctionne de manière entièrement autonome, sans intervention humaine directe. Dans ce mode, le robot utilise des algorithmes de navigation et de détection pour cartographier l'environnement, identifier des obstacles et choisir son itinéraire. Il peut effectuer des inspections pré-définies en analysant différents paramètres environnementaux (température, humidité, vibrations, etc.) en temps réel.
+- **Description** : Le robot fonctionne de manière entièrement autonome, sans intervention humaine directe. Dans ce mode, le robot utilise des algorithmes de navigation et de détection pour cartographier l'environnement, identifier des obstacles et choisir son itinéraire. Dans cette procédure le robot sera donc lancé avec une direction initiale, et à chaque déplacement dans l'espace, aura lieu une analyse pour définir les potentiels obstacles. Les direction disponibles seront mises à jours au fur à mesure pour permettre au robot de longer les murs.
+
 - **Applications pratiques** : Ce mode est particulièrement utile dans les environnements à haut risque, où il est préférable d’éviter la présence humaine. Par exemple, dans les zones industrielles présentant des dangers, comme les usines chimiques, les zones irradiées, ou les zones de maintenance difficiles d'accès.
 - **Avantages** : Réduit les risques pour les opérateurs humains, améliore l’efficacité, assure des inspections régulières sans nécessiter de surveillance constante.
 
