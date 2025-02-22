@@ -1,4 +1,4 @@
-# Dev Web - Groupe 15 - Projet [nom_projet]
+# Dev Web - Groupe 15 - Projet RDI25 
 
 ## Membres du groupe
 
