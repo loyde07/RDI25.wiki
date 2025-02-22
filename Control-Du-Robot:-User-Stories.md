@@ -1,5 +1,5 @@
 ### User Story 1 : Sélection du mode d'inspection  
-**En tant qu'** utilisateur,  
+**En tant qu'** opérateur,  
 **je veux** pouvoir sélectionner un mode d'inspection pour le robot  
 **afin de** l'adapter aux besoins spécifiques de ma mission et aux contraintes de l'environnement.  
 
@@ -11,7 +11,7 @@
 ---
 
 ### User Story 2 : Inspection en autonomie totale  
-**En tant qu'** utilisateur,  
+**En tant qu'** opérateur,  
 **je veux** que le robot puisse réaliser une inspection de manière entièrement autonome  
 **afin de** minimiser l'intervention humaine et garantir une couverture complète de la zone définie.  
 
@@ -24,7 +24,7 @@
 ---
 
 ### User Story 3 : Inspection avec suivi d'itinéraire  
-**En tant qu'** utilisateur,  
+**En tant qu'** opérateur,  
 **je veux** définir un itinéraire précis que le robot doit suivre  
 **afin de** garantir l’inspection de zones spécifiques selon mes priorités.  
 
@@ -37,7 +37,7 @@
 ---
 
 ### User Story 4 : Contrôle à distance du robot  
-**En tant qu'** utilisateur,  
+**En tant qu'** opérateur,  
 **je veux** pouvoir contrôler le robot à distance via une interface web  
 **afin de** réaliser une inspection en temps réel et réagir immédiatement en fonction des données observées.  
 
@@ -50,7 +50,7 @@
 ---
 
 ### User Story 5 : Supervision et notifications  
-**En tant qu'** utilisateur,  
+**En tant qu'** opérateur,  
 **je veux** recevoir des mises à jour en temps réel sur l'état de l'inspection  
 **afin de** suivre la progression et être alerté en cas d'anomalie.  
 
