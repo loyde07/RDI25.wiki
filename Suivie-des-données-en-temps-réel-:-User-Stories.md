@@ -10,6 +10,8 @@
 2. L’utilisateur doit pouvoir voir les zones déjà parcourues ainsi que ceux encore à explorer.
 3. Il doit être possible d’accéder à l’historique du trajet pour analyser le parcours du robot après l’inspection.
 
+---
+
 ### User Story 2 : Visualiser l’itinéraire du robot via la caméra du robot
 
 **En tant** qu’opérateur,
@@ -20,6 +22,7 @@
 1.	L’utilisateur doit pouvoir accéder à une vue en direct de ce que filme la caméra du robot.
 1. 	L'utilisateur peut activer ou désactiver la caméra à tout moment depuis l'interface.
 
+---
 
 ### User Story 3 : Voir les variations de température et d’humidité en temps réel
 
@@ -33,6 +36,8 @@
 2.	Les données doivent être visualisables de manière graphique ou numérique, selon la préférence de l’utilisateur.
 3.	L'utilisateur peut filtrer les données pour voir les températures et humidités spécifiques des zones qu’il sélectionne sur la carte interactive
 
+---
+
 ### User Story 4 : Suivre la construction du périmètre au cours de l’inspection
 
 **En tant** qu’opérateur,
@@ -44,6 +49,8 @@
 1.	L'utilisateur doit pouvoir voir la carte du périmètre se créer dynamiquement à mesure que le robot se déplace dans l’espace.
 2.	La carte doit être mise à jour en temps réel montrant les zones déjà inspectées et celles restantes à explorer.
 3.	 L'utilisateur doit pouvoir explorer la carte pour voir les détails du périmètre créé, et cliquer sur des zones spécifiques pour afficher les données liées (température, humidité, obstacles, etc.).
+
+---
 
 ### User Story 5 : Notifications d’alertes en cas d’anomalies
 
