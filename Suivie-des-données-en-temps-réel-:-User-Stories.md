@@ -1,14 +1,14 @@
-### User Story 5 : Visualiser l’itinéraire et la trajectoire du robot
+### User Story 1 : Visualiser l’itinéraire et la trajectoire du robot
 
 **En tant** qu’opérateur,
 **Je veux** pouvoir voir en temps réel l’itinéraire suivi par le robot et son historique de déplacement,
-**Afin de **mieux comprendre son parcours et analyser son exploration de l’espace inspecté.
+**Afin de* *mieux comprendre son parcours et observer son exploration de l’espace inspecté.
 
 **Critères d'acceptation :**
 
-L’interface doit afficher une carte où la trajectoire du robot est visible en temps réel.
-L’utilisateur doit pouvoir voir les zones déjà parcourues et les comparer aux zones encore à explorer.
-Il doit être possible d’accéder à l’historique du trajet pour analyser le parcours du robot après l’inspection.
+1. L’interface doit afficher une carte où la trajectoire du robot est visible en temps réel.
+2. L’utilisateur doit pouvoir voir les zones déjà parcourues ainsi que ceux encore à explorer.
+3. Il doit être possible d’accéder à l’historique du trajet pour analyser le parcours du robot après l’inspection.
 
 ### User Story 2 : Visualiser l’itinéraire du robot via la caméra du robot
 
