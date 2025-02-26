@@ -31,3 +31,4 @@ L'utilisateur peut ensuite observer l'évolution en temps réel du robot ainsi q
 
 ## Conclusion  
 
+Cet EPIC permet à l'utilisateur de suivre les déplacements du robot et d'accéder aux données collectées en direct via une interface web interactive. L'utilisateur peut personnaliser l'affichage des informations et visualiser la progression du robot en temps réel, avec une vue immersive grâce à la caméra embarquée. Un système d'alertes en temps réel et des outils de navigation offrent un contrôle complet et une interaction dynamique avec le robot pendant l'inspection.
