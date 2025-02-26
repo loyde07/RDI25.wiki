@@ -1,6 +1,6 @@
 ### User Story 1 : Visualiser l’itinéraire et la trajectoire du robot
 
-**En tant** qu’opérateur,
+**En tant** qu’opérateur, 
 **Je veux** pouvoir voir en temps réel l’itinéraire suivi par le robot et son historique de déplacement,
 **Afin de** mieux comprendre son parcours et observer son exploration de l’espace inspecté.
 
@@ -14,7 +14,7 @@
 
 ### User Story 2 : Visualiser l’itinéraire du robot via la caméra du robot
 
-**En tant** qu’opérateur,
+**En tant** qu’opérateur, 
 **Je veux** pouvoir voir en temps réel ce que filme la caméra du robot,
 **Afin de** pouvoir manipuler le robot à distance dans des endroits inaccessibles.
 
