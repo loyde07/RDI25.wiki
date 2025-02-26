@@ -2,7 +2,7 @@
 
 **En tant** qu’opérateur,
 **Je veux** pouvoir voir en temps réel l’itinéraire suivi par le robot et son historique de déplacement,
-**Afin de* *mieux comprendre son parcours et observer son exploration de l’espace inspecté.
+**Afin de** mieux comprendre son parcours et observer son exploration de l’espace inspecté.
 
 **Critères d'acceptation :**
 
@@ -35,8 +35,8 @@
 
 ### User Story 4 : Suivre la construction du périmètre au cours de l’inspection
 
-**En tant **qu’opérateur,
-**Je veux **suivre la création du périmètre et la construction de la carte de l’espace inspecté en temps réel,
+**En tant** qu’opérateur,
+**Je veux** suivre la création du périmètre et la construction de la carte de l’espace inspecté en temps réel,
 **Afin de** pouvoir observer l’avancement de l’inspection et savoir exactement quelle zone a été explorée.
 
 **Critères d'acceptation :**
