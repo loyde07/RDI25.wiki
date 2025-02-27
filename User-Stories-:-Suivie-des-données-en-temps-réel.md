@@ -60,7 +60,7 @@
 
 **Critères d'acceptation :**
 
-1.	L’utilisateur doit recevoir des notifications en temps réel lorsque le robot rencontre un obstacle ou une anomalie technique (p. ex. un blocage ou un obstacle etc).
+1.	L’utilisateur doit recevoir des notifications en temps réel lorsque le robot rencontre un obstacle ou une anomalie technique (par exemple, un blocage ou un obstacle etc.).
 2.	Les alertes doivent être clairement visibles sur l’interface et inclure des détails sur la nature de l’anomalie (type de problème, localisation).
 3.	L’utilisateur doit avoir la possibilité de modifier la trajectoire du robot pour résoudre le problème détecté.
 
