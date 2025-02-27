@@ -6,17 +6,12 @@
 
 # 1. Backend
 
-**[Technologies choisies avec justification]**
+Node.js dans la fullstack MERN
 
 ## 1.1 Justification du choix 
 
-[Cette justification (et toutes celles qui suivent) doit être argumentée avec indication des sources utilisées (par ex. lien vers la biblio spécifiant le n° de la ressource). Elle doit mentionner les technologies concurrentes et indiquer en quoi celle choisie se démarque des autres.  Le choix effectué ne doit pas être trivial.  
+MERN nous permet d'utiliser un seul langage pour la gestion du site que ce soit au niveau du frontend et du backend, celui-ci étant JavaScript. Dans le cadre de notre projet Node.js permet une bonne communication avec la base de donnée MangoDB pour l'insertion des données en temps réel. De plus, la DB etant une NoSQL , elle nous permet d'encoder des données sous frome de JSON favorable pour la création des cartes du robot.
 
-Exemples de ce qu'il ne faut pas faire : 
-"Nous avons choisi Django" 
-- "parce que nous avons fait du Python en Q1 "
-- "parce que nous avions envie d'apprendre cette technologique "
-- "parce que c'est une technologie très utilisée sur Internet ]
 
 # 2. Backend : base de données
 
@@ -26,10 +21,11 @@ Exemples de ce qu'il ne faut pas faire :
 
 # 3. Frontend
 
-**[Technologies choisies avec justification]**
+React
 
 ## 3.1 Justification du choix 
 
+React va permettre plus efficace et moins gourmande l'affichage des données en temps réel en ne mettant à jour que les donnés ayant subit une modification.
 
 # 4. Autres choix
 
