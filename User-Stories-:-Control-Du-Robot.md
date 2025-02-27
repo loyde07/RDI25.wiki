@@ -1,5 +1,5 @@
 ### User Story 1 : Sélection du mode d'inspection  
-**En tant qu'** opérateur,  
+**En tant** qu' opérateur,  
 **je veux** pouvoir sélectionner un mode d'inspection pour le robot  
 **afin de** l'adapter aux besoins spécifiques de ma mission et aux contraintes de l'environnement.  
 
