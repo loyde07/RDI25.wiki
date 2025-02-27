@@ -8,7 +8,7 @@ Une interface web  sera développée, permettant aux utilisateurs de visualiser 
 
 *  	Affichage dynamique sur une carte interactive : Une carte interactive mettra en évidence le parcours effectué par le robot, tout en montrant en temps réel les zones encore à explorer. Cette carte se mettra à jour en continu pour une visualisation actuelle de la progression de l’inspection.
 
-* 	Vue immersive du trajet du robot via caméra embarquée : L'utilisateur pourra visionner en direct le trajet du robot à travers sa caméra intégrée, offrant ainsi une perspective en temps réel de ce que le robot "voit" dans son environnement.
+* 	Vue immersive du trajet du robot via caméra intégrée : L'utilisateur pourra visionner en direct le trajet du robot à travers sa caméra intégrée, offrant ainsi une perspective en temps réel de ce que le robot "voit" dans son environnement.
  
 * 	Système d’alertes en temps réel : L'interface intègrera un système d’alertes (des notifications) pour informer immédiatement l'utilisateur des anomalies rencontrées par le robot, telles que des obstacles, des variations de température anormales ou d'autres éléments. 
 
