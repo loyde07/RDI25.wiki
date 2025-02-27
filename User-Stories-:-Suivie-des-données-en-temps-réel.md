@@ -53,7 +53,7 @@
 **Je veux** voir la carte du périmètre se dessiner dynamiquement,
 **Afin de** suivre l'avancement de l'inspection.
 
-**Critères d'acceptation :**
+**Critère d'acceptation :**
 
 1. La carte est mise à jour en temps réel avec les zones explorées
 
