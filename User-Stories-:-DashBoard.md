@@ -18,4 +18,4 @@
 
 * US 3.2 : En tant que Utilisateur, je veux voir les graphiques de tendances des inspections (sans données critiques) afin d’observer l’évolution des conditions des locaux.
 
-* US 3.3 : En tant qu’opérateur, je veux pouvoir exporter les résultats des inspections que j’ai réalisées afin de les partager avec d’autres parties prenantes.
+* US 3.3 : En tant qu’Utilisateur, je veux pouvoir exporter les résultats des inspections que j’ai réalisées afin de les partager avec d’autres parties prenantes.
