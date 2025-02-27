@@ -10,14 +10,15 @@ Node.js dans la fullstack MERN
 
 ## 1.1 Justification du choix 
 
-MERN nous permet d'utiliser un seul langage pour la gestion du site que ce soit au niveau du frontend et du backend, celui-ci étant JavaScript. Dans le cadre de notre projet Node.js permet une bonne communication avec la base de donnée MangoDB pour l'insertion des données en temps réel. De plus, la DB etant une NoSQL , elle nous permet d'encoder des données sous frome de JSON favorable pour la création des cartes du robot.
+MERN nous permet d'utiliser un seul langage pour la gestion du site que ce soit au niveau du frontend et du backend, celui-ci étant JavaScript. Dans le cadre de notre projet Node.js permet une bonne communication avec la base de donnée MangoDB pour l'insertion des données en temps réel. De plus, la DB etant une NoSQL.
 
 
 # 2. Backend : base de données
 
-**[Technologies choisies avec justification]**
+MangoDB
 
 ## 2.1 Justification du choix 
+La db nous permet d'encoder des données sous frome de JSON favorable pour la création des cartes du robot.
 
 # 3. Frontend
 
