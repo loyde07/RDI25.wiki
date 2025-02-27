@@ -8,7 +8,7 @@ Macedon Raisa | Raimanta-215 | [Lien US] | [Lien US]
 Bouziani Rajae | RajaeBou | [Lien US] | [Lien US] 
 Diallo Alhssanesanee | Hassan-Mumu | [Lien US] | [Lien US] 
 Mayala Luneko Loyde | loyde07 | [Lien US] | [Lien US] 
-Pierrad Marie | Marry5002| [Lien US] | [Lien US] 
+Pierrad Marie | Marry3005| [Lien US] | [Lien US] 
 
 
 ## Description du projet
