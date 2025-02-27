@@ -1,54 +1,61 @@
-### User Story 1 : Visualiser l’itinéraire et la trajectoire du robot
+### User Story 1: Suivi en temps réel de la trajectoire du robot
 
 **En tant** qu’opérateur, 
-**Je veux** pouvoir voir en temps réel l’itinéraire suivi par le robot et son historique de déplacement,
-**Afin de** mieux comprendre son parcours et observer son exploration de l’espace inspecté.
+**je veux** pouvoir voir en temps réel l’itinéraire suivi par le robot sur la carte
+**afin de** voir son déplacement de façon instantanée.
 
 **Critères d'acceptation :**
 
 1. L’interface doit afficher une carte où la trajectoire du robot est visible en temps réel.
-2. L’utilisateur doit pouvoir voir les zones déjà parcourues ainsi que ceux encore à explorer.
-3. Il doit être possible d’accéder à l’historique du trajet pour analyser le parcours du robot après l’inspection.
+2. Les opérateurs doivent pouvoir voir les zones explorées ou non sur la carte.
 
 ---
 
-### User Story 2 : Visualiser l’itinéraire du robot via la caméra du robot
-
-**En tant** qu’opérateur, 
-**Je veux** pouvoir voir en temps réel ce que filme la caméra du robot,
-**Afin de** pouvoir manipuler le robot à distance dans des endroits inaccessibles.
-
-**Critères d'acceptation :**
-1.	L’utilisateur doit pouvoir accéder à une vue en direct de ce que filme la caméra du robot.
-1. 	L'utilisateur peut activer ou désactiver la caméra à tout moment depuis l'interface.
-
----
-
-### User Story 3 : Voir les variations de température et d’humidité en temps réel
+### User story 2: Affichage des relevés de température et d’humidité en temps réel
 
 **En tant** qu’opérateur,
-**Je veux** pouvoir voir les variations de température et d'humidité en temps réel,
-**Afin de** visualiser les conditions climatiques spécifiques dans différentes zones de la pièce.
+**je veux** pouvoir voir les variations de température et d'humidité en temps réel,
+**afin d'** avoir une vision immédiates des conditions climatiques. 
 
-**Critères d'acceptation :**
+**Critère d'acceptation:**
 
-1.	L’utilisateur doit pouvoir voir les relevés de température et d’humidité actualisés en temps réel sur l'interface.
-2.	Les données doivent être visualisables de manière graphique ou numérique, selon la préférence de l’utilisateur.
-3.	L'utilisateur peut filtrer les données pour voir les températures et humidités spécifiques des zones qu’il sélectionne sur la carte interactive
+1. L’interface affiche les données de température et d’humidité mises à jour en temps réel. 
+
+---
+ 
+### User story 3: Choix de la visualisation des données (graphique ou numérique)
+
+**En tant** qu’opérateur,
+**je veux** pouvoir choisir d'afficher les relevés sous forme de graphiques ou de chiffres
+**afin d'** adapter l'affichage à mes préférences.
+
+**Critère d'acceptation:** 
+
+1. L’utilisateur peut sélectionner un affichage graphique ou numérique.
+
+---
+
+### User Story 4: Filtrage des relevés par zone 
+
+**En tant** qu’opérateur,
+**je veux** filtrer les données de température et d'humidité par zones 
+**afin de** me concentrer sur des zones précises.
+
+**Critère d'acceptation:** 
+
+1. L’interface permet de sélectionner une zone pour afficher les relevés correspondants.
 
 ---
 
 ### User Story 4 : Suivre la construction du périmètre au cours de l’inspection
 
 **En tant** qu’opérateur,
-**Je veux** suivre la création du périmètre et la construction de la carte de l’espace inspecté en temps réel,
-**Afin de** pouvoir observer l’avancement de l’inspection et savoir exactement quelle zone a été explorée.
+**Je veux** voir la carte du périmètre se dessiner dynamiquement,
+**Afin de** suivre l'avancement de l'inspection.
 
 **Critères d'acceptation :**
 
-1.	L'utilisateur doit pouvoir voir la carte du périmètre se créer dynamiquement à mesure que le robot se déplace dans l’espace.
-2.	La carte doit être mise à jour en temps réel montrant les zones déjà inspectées et celles restantes à explorer.
-3.	 L'utilisateur doit pouvoir explorer la carte pour voir les détails du périmètre créé, et cliquer sur des zones spécifiques pour afficher les données liées (température, humidité, obstacles, etc.).
+1. La carte est mise à jour en temps réel avec les zones explorées
 
 ---
 
@@ -56,11 +63,22 @@
 
 **En tant** qu’opérateur,
 **Je veux** être averti des cas d’anomalies techniques rencontrées par le robot,
-**Afin de** pouvoir réagir rapidement et trouver des solutions pour libérer le robot.
+**Afin de** pouvoir consulter les détails du problème 
 
 **Critères d'acceptation :**
 
-1.	L’utilisateur doit recevoir des notifications en temps réel lorsque le robot rencontre un obstacle ou une anomalie technique (par exemple, un blocage ou un obstacle etc.).
-2.	Les alertes doivent être clairement visibles sur l’interface et inclure des détails sur la nature de l’anomalie (type de problème, localisation).
+1.  Une alerte s’affiche dès qu’une anomalie technique est détectée (ex : défaillance d’un composant du robot).
+2. L’alerte inclut des informations détaillées sur la nature du problème.
 
+---
+
+### User story 6:  Notification en temps réel en cas d’obstacle détecté
+
+**En tant** qu’opérateur,
+**Je veux** être notifié lorsque le robot rencontre un obstacle, ,
+**Afin de** pouvoir consulter les obstacles
+
+**Critère d'acceptation :** 
+
+1. Une notification est envoyée dès qu’un obstacle est détecté par le robot.
 
