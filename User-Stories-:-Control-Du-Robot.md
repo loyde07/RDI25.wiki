@@ -10,7 +10,6 @@
 
 ---
 
-### User story 1.2 : choix de 
 
 
 ### User Story 2 : Inspection en autonomie totale  
