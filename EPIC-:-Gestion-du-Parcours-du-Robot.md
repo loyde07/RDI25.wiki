@@ -10,7 +10,7 @@ L'EPIC "Gestion du Parcours du Robot" englobe toutes les fonctionnalités liées
 *  	Le parcours peut être sauvegardé sous un nom spécifique.
 ________________________________________
 ## 2. Sélection d'un Parcours Prédéfini :
-*       En tant qu'utilisateur, je veux pouvoir choisir un parcours prédéfini dans une liste, afin que le robot suive automatiquement ce chemin.
+*	En tant qu'utilisateur, je veux pouvoir choisir un parcours prédéfini dans une liste, afin que le robot suive automatiquement ce chemin.
 * 	Critères d'acceptation :
 * 	L'utilisateur voit une liste des parcours disponibles avec une description de chacun.
 * 	Un aperçu du parcours sélectionné s'affiche sur la carte.
