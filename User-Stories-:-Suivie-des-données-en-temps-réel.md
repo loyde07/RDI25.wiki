@@ -47,7 +47,7 @@
 
 ---
 
-### User Story 4 : Suivre la construction du périmètre au cours de l’inspection
+### User Story 5: Suivre la construction du périmètre au cours de l’inspection
 
 **En tant** qu’opérateur,
 **Je veux** voir la carte du périmètre se dessiner dynamiquement,
@@ -59,7 +59,7 @@
 
 ---
 
-### User Story 5 : Notifications d’alertes en cas d’anomalies
+### User Story 6: Notifications d’alertes en cas d’anomalies
 
 **En tant** qu’opérateur,
 **Je veux** être averti des cas d’anomalies techniques rencontrées par le robot,
@@ -72,7 +72,7 @@
 
 ---
 
-### User story 6:  Notification en temps réel en cas d’obstacle détecté
+### User story 7:  Notification en temps réel en cas d’obstacle détecté
 
 **En tant** qu’opérateur,
 **Je veux** être notifié lorsque le robot rencontre un obstacle, ,
