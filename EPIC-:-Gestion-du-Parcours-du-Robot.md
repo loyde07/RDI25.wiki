@@ -3,7 +3,7 @@ L'EPIC "Gestion du Parcours du Robot" englobe toutes les fonctionnalités liées
 
 # User Stories :
 ## 1. Création d'un Nouveau Parcours:
-*       En tant qu'utilisateur, je veux pouvoir tracer un itinéraire sur une carte interactive, afin de créer un parcours personnalisé pour le robot.
+*
 *  	Critères d'acceptation :
 *  	L'utilisateur peut ajouter des points de passage en cliquant sur la carte.
 *  	L'itinéraire se dessine automatiquement entre les points ajoutés.
