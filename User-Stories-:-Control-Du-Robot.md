@@ -47,6 +47,7 @@
 - L’Operateur doit pouvoir déclencher des actions spécifiques (analyse de substances, mesures précises, etc.).  
 - Une faible latence est requise pour assurer une réactivité optimale.  
 
+
 ---
 
 ### User Story 5 : Supervision et notifications  
