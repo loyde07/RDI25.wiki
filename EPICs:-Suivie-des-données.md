@@ -1,18 +1,16 @@
-L’EPIC « suivi en temps réels des données transmises par le robot » permet à un utilisateur d’observer et de visualiser en direct les données relevées par le robot d’inspection lors de ses déplacements. Cela inclut donc la génération de manière synthétique de l’environnement prêt à être exploré, l’affichage en temps réel des relevés de température et d’humidité des différents endroits de la pièce, la cartographie progressive des zones inspectées avec une mise à jour dynamique et la visualisation des obstacles détectés et de leur esquive par le robot par le biais d’une caméra intégrée dans le robot. 
+L’EPIC « suivi des données transmises par le robot » permet à un utilisateur d’observer et de visualiser en direct les données relevées par le robot d’inspection lors de ses déplacements. Cela inclut donc la génération de manière synthétique de l’environnement prêt à être exploré, l’affichage en temps réel des relevés de température et d’humidité des différents endroits de la pièce, la cartographie progressive des zones inspectées avec une mise à jour dynamique et la visualisation des obstacles détectés et de leur esquive par le robot.
 
 ## Interface utilisateur interactive pour la visualisation des données
 
-Une interface web  sera développée, permettant aux utilisateurs de visualiser et d’accéder en temps réel aux données transmises par le robot d’inspection, en fonction de leurs besoins et préférences. Cette interface offrira les options suivantes :
+Une interface web  sera développée, permettant aux utilisateurs de visualiser et d’accéder aux données transmises par le robot d’inspection, en fonction de leurs besoins et préférences. Cette interface offrira les options suivantes :
 
 *  	Personnalisation des types de données affichées : L'utilisateur pourra choisir les informations spécifiques à suivre, telles que la température, l'humidité, les anomalies détectées ou encore les obstacles rencontrés selon les priorités de l’inspection.
 
 *  	Affichage dynamique sur une carte interactive : Une carte interactive mettra en évidence le parcours effectué par le robot, tout en montrant en temps réel les zones encore à explorer. Cette carte se mettra à jour en continu pour une visualisation actuelle de la progression de l’inspection.
-
-* 	Vue immersive du trajet du robot via caméra intégrée : L'utilisateur pourra visionner en direct le trajet du robot à travers sa caméra intégrée, offrant ainsi une perspective en temps réel de ce que le robot "voit" dans son environnement.
  
-* 	Système d’alertes en temps réel : L'interface intègrera un système d’alertes (des notifications) pour informer immédiatement l'utilisateur des anomalies rencontrées par le robot, telles que des obstacles, des variations de température anormales ou d'autres éléments. 
+* 	Système d’alertes: L'interface intègrera un système d’alertes (des notifications) pour informer immédiatement l'utilisateur des anomalies rencontrées par le robot, telles que des obstacles, des variations de température anormales ou d'autres éléments. 
 
-## Processus  d’observation en temps réel du robot
+## Processus d’observation  du robot
 
 Le processus d'observation en temps réel offre à l'utilisateur la possibilité d’accéder aux informations affichées et de choisir la manière dont il souhaite suivre l'inspection. Ce processus se déroulerait probablement en trois étapes principales :
 
