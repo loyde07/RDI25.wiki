@@ -2,7 +2,7 @@
 L'EPIC "Gestion du Parcours du Robot" englobe toutes les fonctionnalités liées à la planification, la création, la modification et la gestion des itinéraires de déplacement du robot d'inspection. Cette EPIC permet aux utilisateurs de définir des parcours automatisés en traçant des chemins sur une carte interactive ou en sélectionnant des itinéraires prédéfinis. Elle inclut également la possibilité de sauvegarder, charger, modifier et supprimer des parcours existants. L'objectif est d'assurer une navigation optimale du robot dans l'environnement cible tout en offrant une interface intuitive pour faciliter la gestion des trajets.
 
 # User Stories :
-## 1. Création d'un Nouveau Parcours :
+## 1. Création d'un Nouveau Parcours:
 *       En tant qu'utilisateur, je veux pouvoir tracer un itinéraire sur une carte interactive, afin de créer un parcours personnalisé pour le robot.
 *  	Critères d'acceptation :
 *  	L'utilisateur peut ajouter des points de passage en cliquant sur la carte.
