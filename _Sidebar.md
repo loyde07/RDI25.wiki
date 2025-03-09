@@ -3,9 +3,9 @@
 1. [Sujet et Groupe](https://github.com/loyde07/RDI25/wiki)
 
 2. 
-   [2.a Analyse des besoins](https://github.com/EphecLLN/Dev-Web-2024/wiki/Analyse-des-besoins)
-   - [Description du client](https://github.com/EphecLLN/Dev-Web-2024/wiki/Analyse-des-besoins#Description-du-client)
-   - [Description du projet](https://github.com/EphecLLN/Dev-Web-2024/wiki/Analyse-des-besoins#Description-du-projet)
+   [2.a Analyse des besoins](https://github.com/loyde07/RDI25/wiki/Analyse-des-besoins)
+   - [Description du client](https://github.com/loyde07/RDI25/wiki/Analyse-des-besoins#Description-du-client)
+   - [Description du projet](https://github.com/loyde07/RDI25/wiki/Analyse-des-besoins#Description-du-projet)
 
    [2.b Backlog (Utilisateurs, Epics, US)](https://github.com/EphecLLN/Dev-Web-2024/wiki/Epic-Us-Backlog)
 
