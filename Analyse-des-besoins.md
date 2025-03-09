@@ -36,8 +36,8 @@ _[prises de notes importantes, à mettre sur le wiki, même si brouillonnes, sou
 
 | Date         | Eléments discutés     | Feedback du client |
 |--------------|-----------------------|--------------------|
-|   12/02      |       Présentation initiale du projet, besoins du client (robot autonome pour inspection, suivi des données en temps réel).                |                    |Intéressé par l'approche MERN + Firebase, insiste sur la robustesse de la cartographie et la latence minimale.
-|     19/02         |     Démo de l’interface maquette (contrôle du robot, statistiques, carte interactive). Discussion sur l’architecture technique.                |                    | 
+|   12/02      |       Présentation initiale du projet, besoins du client (robot autonome pour inspection, suivi des données en temps réel).      |Intéressé par l'approche MERN + Firebase, insiste sur la robustesse de la cartographie et la latence minimale.
+|     19/02         |     Démo de l’interface maquette (contrôle du robot, statistiques, carte interactive). Discussion sur l’architecture technique.                |               Apprécie l’ergonomie du dashboard, demande une meilleure visualisation des données du capteur en temps réel.     | 
 |              |                       |                    |
 
 
