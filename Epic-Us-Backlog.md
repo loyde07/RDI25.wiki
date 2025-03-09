@@ -9,16 +9,26 @@
 
 # 1. Liste des utilisateurs
 
-* Administrateur : 
+* Administrateur :
+ 
 **Rôle** : Responsable technique et gestionnaire du système.
+
 **Missions principales** :
+
 •	Gérer les utilisateurs et leurs droits d’accès.
+
 •	Superviser l’état du robot et résoudre les éventuels problèmes techniques.
+
 •	Configurer et maintenir les serveurs et la base de données.
+
 •	Analyser les logs et l’historique des inspections.
+
  **Droits d’accès** :
+
  Accès total à toutes les fonctionnalités (robot, données, API, gestion des utilisateurs).
+
  Possibilité de modifier la cartographie et les paramètres d’inspection.
+
  Gestion des permissions et des mises à jour du système.
 
 
