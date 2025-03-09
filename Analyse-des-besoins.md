@@ -17,10 +17,13 @@
 
  
 ## 1.1 Présentation du client 
-**Nom de l’entreprise **: TechInspect Solutions
+**Nom de l’entreprise**: TechInspect Solutions
+
 **Domaine d’activité** : Inspection automatisée et supervision industrielle
+
 **Description**
 TechInspect Solutions est une entreprise spécialisée dans le développement de solutions robotiques pour l’inspection et la supervision d’environnements industriels. Ses clients incluent des sociétés dans l’aérospatiale, l’énergie, la logistique et les infrastructures critiques.
+
 **Besoins du client**
 L’entreprise cherche à déployer un robot d’inspection autonome capable de cartographier, analyser et surveiller les installations en temps réel. L’objectif est de réduire les interventions humaines dans les zones difficiles d’accès et d’améliorer la maintenance prédictive grâce à des données collectées en continu.
 
