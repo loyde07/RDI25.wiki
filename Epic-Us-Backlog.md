@@ -15,13 +15,10 @@
 
 **Missions principales** :
 
-•	Gérer les utilisateurs et leurs droits d’accès.
-
-•	Superviser l’état du robot et résoudre les éventuels problèmes techniques.
-
-•	Configurer et maintenir les serveurs et la base de données.
-
-•	Analyser les logs et l’historique des inspections.
+*  	Gérer les utilisateurs et leurs droits d’accès.
+*  	Superviser l’état du robot et résoudre les éventuels problèmes techniques.
+*  	Configurer et maintenir les serveurs et la base de données.
+*  	Analyser les logs et l’historique des inspections.
 
  **Droits d’accès** :
 
@@ -34,30 +31,46 @@
 
 
 * Opérateur terrain : 
+
 **Rôle**: Utilisateur qui contrôle le robot pour effectuer les inspections.
+
 **Missions principales** :
-•	Lancer une inspection en mode manuel / itinéraire / autonome.
-•	Suivre les données en temps réel et analyser les capteurs.
-•	Recevoir des alertes en cas d’anomalie détectée.
-•	Modifier les paramètres de navigation et d’exploration.
+
+*	Lancer une inspection en mode manuel / itinéraire / autonome.
+*	Suivre les données en temps réel et analyser les capteurs.
+*	Recevoir des alertes en cas d’anomalie détectée.
+*	Modifier les paramètres de navigation et d’exploration.
+
 **Droits d’accès** :
- Contrôle du robot et des inspections.
- Accès aux données et aux rapports d’inspection.
+Contrôle du robot et des inspections.
+
+Accès aux données et aux rapports d’inspection.
 
 
 * Client connecté : 
+
 **Rôle** : Consultation des résultats d’inspection pour la gestion du site.
+
 **Missions principales** :
-•	Visualiser l’état des infrastructures et la cartographie interactive.
-•	Recevoir des alertes en cas d’anomalie détectée par le robot.
-•	Accéder aux rapports d’inspection et statistiques.
+
+*	Visualiser l’état des infrastructures et la cartographie interactive.
+*	Recevoir des alertes en cas d’anomalie détectée par le robot.
+*	Accéder aux rapports d’inspection et statistiques.
+
 **Droits d’accès** :
+
 Accès en lecture seule aux rapports et cartographie.
 
 
 # 2. EPICs
 
-_Chaque étudiant décrit ici un EPIC, avec les maquettes associées, pour bien comprendre globalement l'application. La liste des fonctionnalités ("User Stories) des Epic est listée. (Le détail n'est pas obligatoire dans un premier temps.)_
+E01 : [Gestion des parcours du robot](https://github.com/loyde07/RDI25/wiki/EPIC-:-Gestion-du-Parcours-du-Robot)
+
+E02 : [Contrôle du robot](https://github.com/loyde07/RDI25/wiki/EPICs-:-Contr%C3%B4le-du-Robot)
+
+E03 : [Dashboard](https://github.com/loyde07/RDI25/wiki/EPICs-:Dashboard)
+
+E04 : [Suivi des données en temps "réel"](https://github.com/loyde07/RDI25/wiki/EPICs:-Suivie-des-donn%C3%A9es)
 
 # 3. User Stories
 
