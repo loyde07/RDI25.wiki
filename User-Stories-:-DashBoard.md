@@ -4,14 +4,13 @@
 
 * US 1.2 : En tant qu’administrateur, je veux pouvoir attribuer des rôles (opérateur, visiteur) avec des permissions spécifiques afin de sécuriser l’accès aux fonctionnalités.
 
-* US 1.3 : En tant qu’administrateur, je veux pouvoir assigner des utilisateurs à des locaux spécifiques afin de restreindre leur accès aux inspections d’un local précis.
 
 * US 1.4 : En tant qu’administrateur, je veux voir l’historique des connexions et des actions des utilisateurs afin d’assurer la traçabilité et la sécurité du système.
 
 ### Rôle Opérateur
 * US 2.1 : En tant qu’opérateur, je veux pouvoir lancer une inspection sur un local autorisé afin de vérifier son état.
 
-* US 2.2 : En tant qu’opérateur, je veux pouvoir consulter l’historique des inspections des locaux auxquels j’ai accès afin d’analyser les précédentes données.
+* US 2.2 : En tant qu’opérateur, je veux pouvoir consulter l’historique des inspections des locaux afin d’analyser les précédentes données.
 
 ### Rôle Utilisateur
 * US 3.1 : En tant que Utilisateur, je veux voir les inspections passées d’un local sans détails techniques (excluant anomalies et données précises) afin d’avoir une vision globale des interventions.
