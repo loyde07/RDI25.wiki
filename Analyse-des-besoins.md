@@ -34,7 +34,7 @@ L’entreprise cherche à déployer un robot d’inspection autonome capable de 
 
 ### 1.2.2 Compte-rendu de tous les contacts avec le client
  
-_[prises de notes importantes, à mettre sur le wiki, même si brouillonnes, sous quelque forme que ce soit]_
+
 
 
 | Date         | Eléments discutés     | Feedback du client |
