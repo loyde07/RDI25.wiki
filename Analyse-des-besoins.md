@@ -17,8 +17,13 @@
 
  
 ## 1.1 Présentation du client 
+**Nom de l’entreprise **: TechInspect Solutions
+**Domaine d’activité** : Inspection automatisée et supervision industrielle
+**Description**
+TechInspect Solutions est une entreprise spécialisée dans le développement de solutions robotiques pour l’inspection et la supervision d’environnements industriels. Ses clients incluent des sociétés dans l’aérospatiale, l’énergie, la logistique et les infrastructures critiques.
+**Besoins du client**
+L’entreprise cherche à déployer un robot d’inspection autonome capable de cartographier, analyser et surveiller les installations en temps réel. L’objectif est de réduire les interventions humaines dans les zones difficiles d’accès et d’améliorer la maintenance prédictive grâce à des données collectées en continu.
 
-[notamment son domaine d'activité, son entreprise, etc... ]
 
 ## 1.2 Contacts avec le client
 
@@ -31,7 +36,7 @@ _[prises de notes importantes, à mettre sur le wiki, même si brouillonnes, sou
 
 | Date         | Eléments discutés     | Feedback du client |
 |--------------|-----------------------|--------------------|
-|              |                       |                    |
+|   12/02      |       Présentation initiale du projet, besoins du client (robot autonome pour inspection, suivi des données en temps réel).                |                    |
 |              |                       |                    |
 |              |                       |                    |
 
@@ -40,28 +45,65 @@ _[prises de notes importantes, à mettre sur le wiki, même si brouillonnes, sou
 
 ## 2.1 Contexte
 
+
+Dans le secteur industriel, l'inspection et la supervision des infrastructures sont essentielles pour assurer la sécurité et la maintenance des installations. Actuellement, ces opérations sont majoritairement réalisées manuellement, ce qui peut être coûteux, chronophage et risqué pour les opérateurs travaillant dans des environnements dangereux (usines, entrepôts, tunnels, centrales électriques).
+L’objectif de ce projet est de concevoir un robot d’inspection autonome et connecté, capable de cartographier son environnement et de collecter des données en temps réel, tout en étant contrôlable via une interface web interactive.
+
 ## 2.2. Description du besoin 
 
-_[claire et complète + comment il se débrouille actuellement]_
+Problème actuel
+ Méthodes d’inspection manuelles → Temps et coûts élevés.
+ Risque humain → Interventions dans des environnements dangereux.
+ Absence de données en temps réel → Décalage entre l'inspection et l'analyse.
+ Pas de cartographie numérique → Difficulté à analyser les espaces inspectés.
+ Besoins du client
+ Automatiser les inspections pour réduire les risques et les coûts.
+ Avoir un système connecté et en temps réel pour la surveillance.
+ Générer une cartographie dynamique du site inspecté.
+ Collecter et analyser les données via une interface web ergonomique.
+
 
 ## 2.3. Solution imaginée avec le client 
 
-_[bien expliquer l'objectif du projet, mieux avec des maquettes dès que possible pour mieux visualiser l'objectif, que ce soit des photos de dessins, faites avec un outils, etc...]_
+Contrôle du robot → Sélection du mode (Autonome / Itinéraire préprogrammé / Télécommandé).
+Cartographie interactive → Création d’une carte dynamique du site inspecté.
+Surveillance des données capteurs → Température, distance, obstacles détectés.
+ Historique & Rapports → Archivage et export des inspections précédentes.
+ Maquettes prévues
+ Interface web de contrôle du robot.
+ Carte dynamique affichant l’environnement cartographié.
+ Tableau de bord avec statistiques en temps réel
+
 
 ## 2.4. Objectif / valeur ajoutée du projet pour le client 
-_En quoi est-ce que développer votre projet a de la valeur et répond spécifiquement aux besoins du client ?_
+Automatisation & Sécurité → Réduction des risques humains.
+ Inspection en temps réel → Données accessibles immédiatement.
+ Cartographie dynamique → Suivi précis des infrastructures.
+ Optimisation des coûts → Réduction des interventions manuelles.
+Le projet permet donc d’améliorer la gestion des infrastructures industrielles en optimisant la surveillance et l’analyse des inspections.
+
 
 ## 2.5. Contraintes 
 
-_[technologies, demandes du client, performances, budgétaires, langues, documentation, planning, etc...]_
+Budget limité → Solutions open-source privilégiées.
+Utilisation obligatoire d’un Raspberry Pi Pico W.
+
 
 ## 2.6. Alternatives existantes
  
-_[avec comparaisons d'autres applications similaires existantes + mise en valeur de ce projet-ci]_
+
+Inspection manuelle | Facile à mettre en place | Risque humain, temps élevé, coûts élevés
+-- | -- | --
+Drones d’inspection | Autonomie aérienne, vision élargie | Coût très élevé, durée de vol limitée
+Robot autonome sur roues (Projet actuel) | Sécurisé, temps réel, cartographie interactive | Nécessite des capteurs et de l’IA pour éviter les   obstacles
+
 
 ## 2.7. Objectifs long terme de ce projet 
 
-_[S'il y en a, quid du suivi, de la maintenance, du coût ?]_
+Évolutivité → Ajouter plus de capteurs (caméra thermique, capteur de gaz).
+ Maintenance → Documentation et mises à jour logicielles prévues.
+ Optimisation IA → Améliorer la reconnaissance des environnements et l’autonomie du robot.
+ Portabilité → Adapter la solution pour d’autres secteurs (agriculture, médical, sécurité).
 
 ## 2.8. Présentation des principes de conception UI et du Design
 
