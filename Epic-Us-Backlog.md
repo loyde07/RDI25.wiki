@@ -9,13 +9,41 @@
 
 # 1. Liste des utilisateurs
 
-_[La descriptions des différents types d'utilisateurs de l'application, par exemple :
-]_
-* Administrateur : [Explication du métier]
+* Administrateur : 
+**Rôle** : Responsable technique et gestionnaire du système.
+**Missions principales** :
+•	Gérer les utilisateurs et leurs droits d’accès.
+•	Superviser l’état du robot et résoudre les éventuels problèmes techniques.
+•	Configurer et maintenir les serveurs et la base de données.
+•	Analyser les logs et l’historique des inspections.
+ **Droits d’accès** :
+ Accès total à toutes les fonctionnalités (robot, données, API, gestion des utilisateurs).
+ Possibilité de modifier la cartographie et les paramètres d’inspection.
+ Gestion des permissions et des mises à jour du système.
 
-* Client connecté : [Description des spécificités de cet utilisateur, de ses besoins spécifiques et de ses droits d'accès]
 
-* Secrétaire: [Description des spécificités de cet utilisateur, de ses besoins spécifiques et de ses droits d'accès]
+
+* Opérateur terrain : 
+**Rôle**: Utilisateur qui contrôle le robot pour effectuer les inspections.
+**Missions principales** :
+•	Lancer une inspection en mode manuel / itinéraire / autonome.
+•	Suivre les données en temps réel et analyser les capteurs.
+•	Recevoir des alertes en cas d’anomalie détectée.
+•	Modifier les paramètres de navigation et d’exploration.
+**Droits d’accès** :
+ Contrôle du robot et des inspections.
+ Accès aux données et aux rapports d’inspection.
+
+
+* Client connecté : 
+**Rôle** : Consultation des résultats d’inspection pour la gestion du site.
+**Missions principales** :
+•	Visualiser l’état des infrastructures et la cartographie interactive.
+•	Recevoir des alertes en cas d’anomalie détectée par le robot.
+•	Accéder aux rapports d’inspection et statistiques.
+**Droits d’accès** :
+Accès en lecture seule aux rapports et cartographie.
+
 
 # 2. EPICs
 
