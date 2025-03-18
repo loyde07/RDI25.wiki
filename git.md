@@ -5,3 +5,8 @@
 
 ```
 ## 1. Explication et justification du git workflow utilisé
+
+brache main --> pour les commits avant permettant le déploiement final 
+|__ dev --> brache pour les commits des fonctionnalités abouties 
+   |___ fonctionalité_01
+   |___ focntionalité_02--> sous-braches pour chaque fonctionnalité 
