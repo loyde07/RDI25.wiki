@@ -73,6 +73,12 @@ E03 : [Dashboard](https://github.com/loyde07/RDI25/wiki/EPICs-:Dashboard)
 E04 : [Suivi des données en temps "réel"](https://github.com/loyde07/RDI25/wiki/EPICs:-Suivie-des-donn%C3%A9es)
 
 # 3. User Stories
+US - [Controle du robot](https://github.com/loyde07/RDI25/wiki/User-Stories-:-Control-Du-Robot)
+
+US - [DashBoard](https://github.com/loyde07/RDI25/wiki/User-Stories-:-DashBoard)
+
+US - [Suivie des données](https://github.com/loyde07/RDI25/wiki/User-Stories-:-Suivie-des-donn%C3%A9es-en-temps-r%C3%A9el)
+
 
 _Mettre ici le lien vers le logiciel que vous utiliser pour définir votre backlog, ou décrire directement les US ici i c'est votre choix._
 _Au fur et à mesure de l'avancement di projet, vous complèterez les User Stories. Il est attendu un soin tout particulier pour la description des US personelles. Le nom de l'auteur de l'US est clairement indiqué dans le backlog._
