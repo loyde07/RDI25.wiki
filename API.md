@@ -14,8 +14,47 @@
 
 ```
 ## 1. Choix de conception pour l'API
+--> Ressources : 
+- locaux
+- users
+- cartes
+
+--> Nommages en camelCase car utilisation de JS
+
+--> Technologies
+
+MongoDB pour une base NoSQL flexible
+
+Express.js pour la gestion des routes et middleware
+
+Node.js pour le backend asynchrone
+
+React pour le frontend (si pertinent à mentionner)
 
 ## 2. Documentation de l'API
-_Lien vers la doc, ou directement la documentation_
+avec Postman ( bientot Swagger)
+
+GET /api/locals/
+
+
+POST /api/locals/
+{
+    "nom": "local 203",
+    "tempMoy": "24",
+    "carte": "exemple.com/image"
+}
+
+PUT /api/locals/:id
+
+DELETE /api/locals/:id
+
+
+Principes REST 
+  - endpoint clairs ex: /api/locals
+  - utilisation verbes HTTP : get, post, put, delete
+  - réponses JSON
+  - status HTTP pour chaque requête
 
 ## 3. Outils utilisés pour développer et tester l'API 
+
+curl -X GET http://localhost:5000/locals/
