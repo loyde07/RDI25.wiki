@@ -13,23 +13,17 @@ Pierrad Marie | Marry3005| [Lien US] | [Lien US]
 
 ## Description du projet
 
-Ce projet consiste à développer un robot d’inspection et de supervision capable de se déplacer de manière autonome ou télécommandée dans un environnement défini. Il est équipé de capteurs pour collecter des données (distance, température, etc.), les envoyer en temps réel vers un site web interactif, et permettre une visualisation et une analyse des résultats.
+Ce projet consiste à développer une application web qui permet de gérer l'organisation et l'avancement d'un tournois de jeux vidéo. Il contiendra toutes les teams participant au tournois ainsi que leur nombre de point accumulé tout au long de celui-ci. Une vue sur les résultats des différents match est également disponible grâce à un Bracket. Lorqu'une équipe s'inscrit elle est alors placée aléatoirement dans celui-ci.
+L'inscription ce fait par un seul membre de l'équipe, il enregistre le nom de sa team ainsi que le nom de ses coéquipiers en spécifiant leur nom, l'école d'ou ils viennent et leur niveau.
 
-* Client : Entreprises de maintenance industrielle, bâtiments sécurisés, entrepôts, laboratoires.
-* Cible : Opérateurs techniques, ingénieurs de supervision, responsables de maintenance.
-
-1. Interface de contrôle du robot (mode autonome / télécommandé).
-2. Carte interactive générée à partir des capteurs du robot.
-3. Tableau de bord des statistiques (température, distance parcourue, historique des inspections).
+* Client : Les organisateurs du tournois.
+* Cible : Les joueurs, les visiteurs su site et les spectateurs.
 
 ## Technologies choisies
 
 * Backend : FireBase, MangoDB, Node.js
 * Frontend : React.js
-* Robot & Communication :
-> Raspberry Pi Pico W → Unité centrale du robot.
-> MicroPython / C++ → Programmation du robot et gestion des capteurs.
-> Protocoles MQTT / HTTP / WebSockets → Communication entre le robot et le serveur.
+
 
 ## Site du projet
 
