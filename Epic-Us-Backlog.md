@@ -1,3 +1,4 @@
+# Résumé coaching 2b 
 
 * Les utilisateurs de l'application sont identifiés et présentés dans le Wiki dans le backlog, éventuellement en utilisant des personas. 
 * Les EPIC(regroupement logique de fonctionnalités) sont définies et décrites pour le projet, un EPIC par étudiant. Les User stories des EPIC sont listées (pas encore le détail). Les EPICS s'accompagnent de maquettes pour comprendre l'application visée.
@@ -5,13 +6,23 @@
 
 # 1. Liste des utilisateurs
 
-_[La descriptions des différents types d'utilisateurs de l'application, par exemple :
-]_
-* Administrateur : [Explication du métier]
+Le site web dédié à la LAN EPHEC sera utilisé par plusieurs types d’utilisateurs ayant chacun des besoins spécifiques et des niveaux d’accès différents. Il est essentiel d’identifier clairement ces rôles pour structurer la plateforme, les droits d’accès et l’ergonomie de l’interface en conséquence.
 
-* Client connecté : [Description des spécificités de cet utilisateur, de ses besoins spécifiques et de ses droits d'accès]
+- **Administrateur** : 
 
-* Secrétaire: [Description des spécificités de cet utilisateur, de ses besoins spécifiques et de ses droits d'accès]
+  Organisateur officiel de la LAN, un professeur ou membre du personnel du Secteur Tech de l’EPHEC.  
+
+- **Joueur (Client connecté)** :
+
+  Étudiant ou participant externe inscrit à l’événement.  
+
+- **Visiteur (non connecté)** :
+
+  Personne externe à l’événement, curieuse ou intéressée par la LAN.  
+
+- **Modérateur / Aide-organisateur** : 
+
+  Étudiant volontaire ou assistant désigné par l’administrateur pour aider à la gestion.  
 
 # 2. Epic
 
