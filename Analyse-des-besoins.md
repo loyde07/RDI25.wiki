@@ -115,4 +115,8 @@ Ces solutions, bien que fonctionnelles, ne sont pas centralisées, et rendent la
 - Ajouter une **dimension communautaire**, comme un forum ou un classement global.
 - Intégrer d’autres événements (hackathons, tournois d’échecs, compétitions robotiques) pour en faire une plateforme **événementielle EPHEC Tech** plus large.
 
+## 2.8. Présentation des principes de conception UI et du Design
+
+_[Explication de l'ergonomie de votre interface utilisateur, en référence aux principes vus au cours théorique, Contraintes/choix du client, maquettes du site, polices/palettes choisies, ...]_ 
+
 
