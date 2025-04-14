@@ -16,6 +16,7 @@ Lorsque le visiteur cliquera sur le bouton tournois il verra l'arbre des tournoi
 
 
 # Critère d'acceptation (scénario)
+
     Scénario 1 --> Affichage de l'arbre:
 
        * Étant un visiteur
