@@ -15,5 +15,33 @@ Lorsque le visiteur cliquera sur le bouton tournois il verra l'arbre des tournoi
 # Visuelle
 
 
-#  
+# Critère d'acceptation (scénario)
+    Scénario 1 --> Affichage de l'arbre:
+
+       * Étant un visiteur
+
+       * Quand je vais sur /tournament
+
+       * Alors je vois les équipes placées dans l’arbre du tournoi
+
+       * Et les matchs sont créés en paire (2 équipes par match)
+
+       * Et le nom de chaque équipe est visible
+
+    Scénario 2 --> Résultat visible
+      
+       * Quand un gagnant est défini via l’interface admin
+
+       * Ce gagnant est affiché de manière visuelle dans l’arbre (ex : couleur différente, surlignage)
+
+    Scénario 3 -->  Cas d'erreur
+
+       * Si un nombre impair d’équipes est inscrit
+
+       * Le tournois ne peux commencer 
+
+
+
+
+   
 
