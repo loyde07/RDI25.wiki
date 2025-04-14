@@ -25,17 +25,15 @@ Scénario 1 --> Affichage de l'arbre:
 * Et les matchs sont créés en paire (2 équipes par match)
 * Et le nom de chaque équipe est visible
 
-    Scénario 2 --> Résultat visible
+Scénario 2 --> Résultat visible
       
-       * Quand un gagnant est défini via l’interface admin
+* Quand un gagnant est défini via l’interface admin
+* Ce gagnant est affiché de manière visuelle dans l’arbre (ex : couleur différente, surlignage)
 
-       * Ce gagnant est affiché de manière visuelle dans l’arbre (ex : couleur différente, surlignage)
+Scénario 3 -->  Cas d'erreur
 
-    Scénario 3 -->  Cas d'erreur
-
-       * Si un nombre impair d’équipes est inscrit
-
-       * Le tournois ne peux commencer 
+* Si un nombre impair d’équipes est inscrit
+* Le tournois ne peux commencer 
 
 
 
