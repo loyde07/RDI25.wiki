@@ -19,15 +19,11 @@ Lorsque le visiteur cliquera sur le bouton tournois il verra l'arbre des tournoi
 
 Scénario 1 --> Affichage de l'arbre:
 
-> * Étant un visiteur
-
-       * Quand je vais sur /tournament
-
-       * Alors je vois les équipes placées dans l’arbre du tournoi
-
-       * Et les matchs sont créés en paire (2 équipes par match)
-
-       * Et le nom de chaque équipe est visible
+* Étant un visiteur
+* Quand je vais sur /tournament
+* Alors je vois les équipes placées dans l’arbre du tournoi
+* Et les matchs sont créés en paire (2 équipes par match)
+* Et le nom de chaque équipe est visible
 
     Scénario 2 --> Résultat visible
       
