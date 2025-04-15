@@ -52,6 +52,10 @@ Critères d’acceptation :
 
 * Les scores et classements sont visibles par les autres utilisateurs en lecture seule.
 
+
+***
+
+
 4. Statistiques par équipe et joueur
 
 En tant qu'organisateur, je veux consulter des statistiques détaillées pour chaque équipe et chaque joueur afin d’analyser les performances.
