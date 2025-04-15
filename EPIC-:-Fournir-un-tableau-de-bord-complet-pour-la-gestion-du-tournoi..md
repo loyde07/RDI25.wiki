@@ -68,6 +68,10 @@ Critères d’acceptation :
 
 * Les statistiques sont automatiquement mises à jour après chaque match.
 
+
+***
+
+
 5. Filtres et recherche
 
 En tant qu'utilisateur, je veux filtrer et rechercher des matchs par équipe, date ou phase de tournoi pour accéder rapidement à une information spécifique.
