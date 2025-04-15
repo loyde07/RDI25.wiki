@@ -65,34 +65,45 @@ Critères d’acceptation :
 * Les statistiques sont automatiquement mises à jour après chaque match.
 
 5. Filtres et recherche
+
 En tant qu'utilisateur, je veux filtrer et rechercher des matchs par équipe, date ou phase de tournoi pour accéder rapidement à une information spécifique.
 
 Critères d’acceptation :
 
-Des champs de recherche et filtres dynamiques sont disponibles.
+* Des champs de recherche et filtres dynamiques sont disponibles.
 
-Le tableau se met à jour automatiquement selon les filtres sélectionnés.
+* Le tableau se met à jour automatiquement selon les filtres sélectionnés.
 
-Les filtres sont accessibles depuis le tableau de bord principal.
+* Les filtres sont accessibles depuis le tableau de bord principal.
+
+
+***
+
 
 6. Gestion des rôles et accès
+
 En tant qu'organisateur, je veux attribuer des rôles aux utilisateurs (admin, arbitre, viewer) afin de contrôler l’accès aux différentes fonctionnalités.
 
 Critères d’acceptation :
 
-Un menu permet d’ajouter ou modifier les rôles des utilisateurs.
+* Un menu permet d’ajouter ou modifier les rôles des utilisateurs.
 
-Chaque rôle a un niveau d'accès spécifique.
+* Chaque rôle a un niveau d'accès spécifique.
 
-Les utilisateurs ne peuvent voir ou modifier que ce que leur rôle permet.
+* Les utilisateurs ne peuvent voir ou modifier que ce que leur rôle permet.
+
+
+***
+
 
 7. Exportation et importation des données du tournoi
+
 En tant qu’organisateur, je veux pouvoir exporter et importer les données du tournoi pour les partager ou les archiver.
 
 Critères d’acceptation :
 
-Les données sont exportables en formats standards (CSV, PDF).
+* Les données sont exportables en formats standards (CSV, PDF).
 
-Un bouton permet d'importer un fichier de données (matchs, scores).
+* Un bouton permet d'importer un fichier de données (matchs, scores).
 
-Les données importées sont automatiquement ajoutées au tableau de bord.
+* Les données importées sont automatiquement ajoutées au tableau de bord.
