@@ -4,6 +4,7 @@ Mettez au fur et à mesure tout ce qui vous est utile, en le classant au mieux :
 Si URL : 
 
 site de référence: https://play.belgianstudentnetwork.be/en/tournaments
+
 vidéo utiliser pour comprendre le langage: https://www.youtube.com/watch?v=O3BUHwfHf84&ab_channel=freeCodeCamp.org
 
 Si document publié : 
