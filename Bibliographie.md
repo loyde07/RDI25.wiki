@@ -2,7 +2,7 @@
 Mettez au fur et à mesure tout ce qui vous est utile, en le classant au mieux : site, livre, vidéos, formations, forum, repo github, ...]
 
 Si URL : 
-* Auteur, titre, date de publication, URL, date de consultation
+site de référence: https://play.belgianstudentnetwork.be/en/tournaments
 
 Si document publié : 
 * Auteur, titre, date de publication, éditeur, collection, #page
