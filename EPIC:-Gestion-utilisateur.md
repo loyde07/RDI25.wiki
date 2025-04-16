@@ -80,7 +80,7 @@ Dans cette fenêtre, il sera également possible de créer ou de voire les infor
 - Je suis notifié en cas de succès ou d’échec.
 
 
-####  US05 – Création ou adhésion à une team (partie liée à l’EPIC)
+####  US05 – Création ou adhésion à une team 
  En tant que **joueur**,  
  je veux créer une nouvelle team ou rejoindre une team existante,  
  afin d’interagir avec d’autres joueurs sur la plateforme.
@@ -100,17 +100,6 @@ Dans cette fenêtre, il sera également possible de créer ou de voire les infor
 - Je peux voir une liste de tous les utilisateurs inscrits.
 - Je peux supprimer un utilisateur ou modifier ses informations (hors mot de passe).
 - Je peux leur attribuer un rôle (`joueur`, `modérateur`, etc.).
-
-
-####  US07 – Validation des inscriptions en tant que **modérateur**
- En tant que **modérateur**,  
- je veux vérifier que les utilisateurs s’inscrivent avec des données valides,  
- afin de m’assurer que la communauté reste conforme aux règles de la plateforme.
-
- **Critères d'acceptation** :
-- Je peux voir la liste des nouveaux inscrits.
-- Je peux signaler un utilisateur au besoin ou envoyer une notification d’avertissement.
-- Je ne peux pas modifier directement les données mais je peux en demander la modification.
 
 
 
