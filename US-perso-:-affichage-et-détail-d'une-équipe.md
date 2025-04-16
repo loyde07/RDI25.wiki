@@ -46,14 +46,14 @@ Le visiteur voit le carrousel avec plusieurs équipes. Il clique sur une équipe
 
 ## Tâches Techniques: 
 
-**Librairies utilisées : **
+**Librairies utilisées :**
 
 * React (front)
 * Axios (requêtes API)
 * Mongoose (MongoDB)
 * Express (serveur)
 
-**Endpoints API : **
+**Endpoints API :**
 
 GET /teams -> récupération des logos 
 
