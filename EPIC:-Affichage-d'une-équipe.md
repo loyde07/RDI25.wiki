@@ -58,7 +58,7 @@ afin d’accéder aux informations détaillées de cette équipe.
 
 ### **User Story 4 : Affichage des détails d’une équipe**
 
-En tant qu’utilisateur,
+En tant que visiteur,
 je veux consulter le nom, le logo et la liste des membres d’une équipe sélectionnée,
 afin de mieux connaître sa composition.
 
