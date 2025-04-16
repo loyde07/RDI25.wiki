@@ -32,7 +32,7 @@ Dans cette fenêtre, il sera également possible de créer ou de voire les infor
 # User Stories 
 
 
-####  US01 – Inscription en tant que **visiteur**
+####  USR01 – Inscription en tant que **visiteur**
  En tant que **visiteur** (utilisateur non connecté),  
  je veux accéder à une page d’inscription avec un formulaire,  
  afin de créer un compte personnel et commencer à utiliser la plateforme.
@@ -45,7 +45,7 @@ Dans cette fenêtre, il sera également possible de créer ou de voire les infor
 - Une fois inscrit, je suis redirigé vers la page de mon compte.
 
 
-####  US02 – Connexion en tant que **visiteur**
+####  USR02 – Connexion en tant que **visiteur**
  En tant que **visiteur**,  
  je veux accéder à une page de connexion,  
  afin d’entrer mes identifiants et accéder à mon compte joueur.
@@ -57,7 +57,7 @@ Dans cette fenêtre, il sera également possible de créer ou de voire les infor
 - L’authentification sécurisée est respectée (vérification hash + token/session).
 
 
-####  US03 – Consultation du compte en tant que **joueur**
+####  USR03 – Consultation du compte en tant que **joueur**
  En tant que **joueur** (utilisateur connecté),  
  je veux accéder à la page de mon compte,  
  afin de consulter mes informations personnelles.
@@ -67,7 +67,7 @@ Dans cette fenêtre, il sera également possible de créer ou de voire les infor
 - Je vois les informations de ma team s’il y en a une.
 
 
-####  US04 – Modification du profil en tant que **joueur**
+####  USR04 – Modification du profil en tant que **joueur**
  En tant que **joueur**,  
  je veux pouvoir modifier mes informations personnelles,  
  afin de mettre à jour mes données (pseudo, mot de passe, logo, etc.).
@@ -80,7 +80,7 @@ Dans cette fenêtre, il sera également possible de créer ou de voire les infor
 - Je suis notifié en cas de succès ou d’échec.
 
 
-####  US05 – Création ou adhésion à une team 
+####  USR05 – Création ou adhésion à une team 
  En tant que **joueur**,  
  je veux créer une nouvelle team ou rejoindre une team existante,  
  afin d’interagir avec d’autres joueurs sur la plateforme.
@@ -91,7 +91,7 @@ Dans cette fenêtre, il sera également possible de créer ou de voire les infor
 - Je vois les membres de ma team.
 
 
-####  US06 – Gestion des utilisateurs en tant qu’**admin**
+####  USR06 – Gestion des utilisateurs en tant qu’**admin**
  En tant qu’**admin**,  
  je veux voir tous les utilisateurs inscrits sur la plateforme,  
  afin de pouvoir modérer, supprimer ou modifier leurs droits si besoin.
