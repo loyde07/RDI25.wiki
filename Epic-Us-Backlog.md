@@ -26,7 +26,7 @@ Le site web dédié à la LAN EPHEC sera utilisé par plusieurs types d’utilis
 
 # 2. Epic
 
-_Chaque étudiant décrit ici un EPIC, avec les maquettes associées, pour bien comprendre globalement l'application. La liste des fonctionnalités ("User Stories) des Epic est listée, sans le détail dans un premier temps._
+- [Gestion Utilisateurs](https://github.com/loyde07/RDI25/wiki/EPIC:-Gestion-utilisateur)
 
 # 3. User Stories
 
