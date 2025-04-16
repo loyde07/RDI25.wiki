@@ -11,8 +11,6 @@
 
 ## 1. Choix du serveur d'hébergement
 
-[Présentation et justification du serveur choisi : configuration matérielle, prix, garanties fournies par le fournisseur, ...]
-
 Présentation et justification du serveur choisi : Le serveur choisi est une VPS OVH fournie par l'école. Ce serveur est une solution adaptée car elle permet de gérer plusieurs conteneurs Docker pour les différents services (frontend, backend, base de données, etc.). Il dispose de ressources suffisantes pour héberger le site et gérer les requêtes des utilisateurs, avec une bonne capacité de scalabilité pour s'adapter aux besoins du tournoi.
 
 Configuration matérielle : La VPS possède un processeur performant, une quantité suffisante de RAM et un espace disque évolutif, ce qui permet d'assurer un hébergement stable pour l'ensemble des services.
@@ -23,13 +21,12 @@ Garanties fournies par le fournisseur : OVH offre une garantie de disponibilité
 
 ## 2. Choix du serveur d'hébergement
 
-[Présentation et justification du serveur choisi : configuration matérielle, prix, garanties fournies par le fournisseur, ...]
 
 Le fournisseur choisi est OVH, une entreprise reconnue pour la qualité de ses services d'hébergement. La VPS fournie par OVH dispose de ressources suffisantes pour héberger plusieurs services, tout en étant à un prix abordable pour les étudiants. Les garanties d'OVH incluent une disponibilité stable et des mises à jour régulières pour assurer la sécurité des serveurs.
 
 ## 3. Technique de déploiement
 
-[Schéma + explication de la méthodologie de déploiement du code sur le serveur.  Quand le code est-il déployé/mis à jour?  Quelles sont les étapes?  Les outils utilisés?  Avez-vous mis de l'automatisation en place? ]
+![image](https://github.com/user-attachments/assets/ee73c9ab-9a5f-4baa-a6ab-2f3e5acb555b)
 
 Schéma et explication de la méthodologie de déploiement du code sur le serveur : Le déploiement du code se fait à partir d'un dépôt Git, où le code source est mis à jour régulièrement. Le processus de déploiement se fait manuellement pour l'instant, avec des mises à jour effectuées à chaque modification importante du code. Les étapes du déploiement incluent :
 
