@@ -39,6 +39,8 @@ Le joueur est désormais lié à une équipe (soit en tant que créateur, soit e
 
 L'équipe est mise à jour dans la base, et visible dans le profil du joueur.
 
+
+### Maquette
 une description textuelle claire et complète, accompagnée de maquettes, définissant précisément la US, notamment son début et sa fin.
 les US sont bien découpées. Une US devrait porter sur un (et un seul) ajout fonctionnel utile au client. Idéalement une US devrait pouvoir être implémentée en une journée.
 la référence aux autres US liées, à faire avant ou après, est indiquée pour bien comprendre le contexte
