@@ -22,8 +22,9 @@ Une liste de tous ses membres, incluant pour chacun :
 
 Cette section est affichée sous le carrousel, avec une mise en page. Chaque changement de sélection dans le carrousel met automatiquement à jour les informations affichées. 
 
-**Début de la  fonctionnalité: **
+**Début de la  fonctionnalité:**
 Elle commence au moment où le visiteur clique sur le logo d’une équipe affichée dans le carrousel.
+
 **Fin de la fonctionnalité:**
 Elle se termine lorsque le visiteur fini de consulter les détails affichés de l’équipe sélectionnée et peut librement revenir ou changer de sélection via le carrousel
 
