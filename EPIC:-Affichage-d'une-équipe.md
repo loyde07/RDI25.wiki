@@ -42,7 +42,7 @@ afin de faire défiler les logos des différentes équipes pour accéder aux inf
 
 * Les flèches de navigation gauche/droite doivent être visibles.
 * Le clic sur une flèche permet de faire défiler les logos dans la bonne direction.
-* Le défilement doit boucler (passer de la dernière à la première équipe, et inversement).
+* Le défilement doit faire une boucle (c'est-à-dire, passer de la dernière à la première équipe, et inversement).
 
 ### **User Story 3 : Sélection d’une équipe**
 
