@@ -22,7 +22,7 @@ En tant qu’organisateur, je veux pouvoir configurer les paramètres du tournoi
 
 Critères d’acceptation :
 
-* Plusieurs formats sont proposés : élimination simple, double élimination, poules, round robin, etc.
+* Plusieurs formats sont proposés : élimination simple, double élimination. 
 
 * Les paramètres sont enregistrables et modifiables avant le lancement.
 
