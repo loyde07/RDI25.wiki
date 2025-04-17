@@ -44,18 +44,7 @@ Petit scénario explicatif :
 
 Le visiteur voit le carrousel avec plusieurs équipes. Il clique sur une équipe qui attire son attention. Automatiquement, les informations de cette équipe apparaissent sous le carrousel. Il peut lire la liste des membres, identifier les écoles représentées. Il clique sur une autre équipe, les infos se mettent à jour instantanément et rebelote. 
 
-## Tâches Techniques: 
 
-**Librairies utilisées :**
-
-* React (front)
-* Axios (requêtes API)
-* Mongoose (MongoDB)
-* Express (serveur)
-
-**Endpoints API :**
-
-GET /teams -> récupération des logos 
 
 
 
