@@ -23,7 +23,10 @@
 
 ## 2.1 Diagrammes liés à la base de données
 
-![image](https://github.com/user-attachments/assets/eebbf4bc-47e1-401a-9ec5-9b91990132ca)
+![image](https://github.com/user-attachments/assets/67ee9805-f09f-4ab6-b25e-5ada9abd7b5c)
+
+
+![image](https://github.com/user-attachments/assets/b643b424-8126-4f11-9557-1a39d6f39246)
 
 
 ## 2.2 Résumé du fonctionnement général de l'application (idéalement avec un schéma)
@@ -34,7 +37,65 @@
 
 ## 3.1 Organisation du code
 
-[Présentation de la structure/hiérarchie des fichiers et dossiers du code source du frontend]
+```bash
+
+
+api_backend/
+   ├── controllers/
+   │   └── controller.joueur.js        # Si tu veux séparer les contrôleurs
+   ├── models/
+   │   ├── team.model.js               # Schéma Mongoose pour les teams
+   │   ├── joueur.model.js             # Schéma Mongoose pour les joueurs
+   │   ├── ecole.model.js              # Schéma Mongoose pour les écoles
+   │   ├── tournois.model.js           # Schéma Mongoose pour les tournois
+   │   └── match.model.js              # Schéma Mongoose pour les matchs
+   ├── routes/
+   │   ├── r.team.js                   # Routes liées aux équipes
+   │   ├── r.joueur.js                 # Routes liées aux joueurs
+   │   ├── r.tournois.js               # Routes liées aux tournois
+   │   └── r.match.js                  # Routes liées aux matchs
+   ├── config/
+   │   └── db.js                       # Connexion MongoDB
+   └── server.js                       # Entrée principale du backend (Express)
+   │
+   │
+   ├── .env                                # Variables d’environnement
+   ├── .gitignore
+   ├── package.json
+   └── README.md
+frontend/
+├── public/
+│   └── img
+├── src/
+│   ├── assets/                      # Images, logos, icônes
+│   ├── components/                 # Composants réutilisables (Navbar, Button, etc.)
+│   │   ├── TeamCard.jsx
+│   │   ├── MatchCard.jsx
+│   │   └── Loader.jsx
+│   ├── pages/                      # Pages principales
+│   │   ├── Home.jsx
+│   │   ├── Login.jsx
+│   │   ├── Register.jsx
+│   │   ├── Teams/
+│   │   │   ├── CreateTeam.jsx
+│   │   │   ├── JoinTeam.jsx
+│   │   │   └── TeamProfile.jsx
+│   │   ├── Tournois/
+│   │   │   ├── TournoiList.jsx
+│   │   │   └── TournoiDetail.jsx
+│   │   └── Matchs/
+│   │       └── MatchList.jsx
+│   ├── index.html
+│   ├── styles/                     # Fichiers CSS, SASS ou Tailwind config
+│   │   └── main.css
+│   ├── App.jsx
+│   └── main.jsx                    # Point d’entrée React
+├── vite.config.js / webpack.config.js
+└── package.json
+
+
+
+```
 
 ## 3.2 Apparence
 
