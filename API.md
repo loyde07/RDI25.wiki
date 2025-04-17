@@ -27,6 +27,7 @@ React pour le frontend
 ## 2. Documentation de l'API
 avec Postman ( bientot Swagger)
 
+```bash
 GET /api/teams/
 → Récupère toutes les équipes
 
@@ -54,7 +55,9 @@ PATCH /api/joueurs/me/team
 
 DELETE /api/teams/:id/leave
 → Le joueur connecté quitte son équipe (optionnel)
+```
 
+```bash
 
 GET /api/tournois/:id/teams
 → Liste des équipes inscrites dans un tournoi
@@ -68,7 +71,7 @@ POST /api/tournois/:id/teams
 DELETE /api/tournois/:id/teams/:teamId
 → Retire une équipe du tournoi
 
-
+```
 
 Principes REST 
   - endpoint clairs ex: /api/locals
