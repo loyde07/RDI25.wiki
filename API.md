@@ -14,14 +14,7 @@
 
 ```
 ## 1. Choix de conception pour l'API
---> Ressources : 
-- locaux
-- users
-- cartes
 
---> Nommages en camelCase car utilisation de JS
-
---> Technologies
 
 MongoDB pour une base NoSQL flexible
 
@@ -29,24 +22,52 @@ Express.js pour la gestion des routes et middleware
 
 Node.js pour le backend asynchrone
 
-React pour le frontend (si pertinent à mentionner)
+React pour le frontend 
 
 ## 2. Documentation de l'API
 avec Postman ( bientot Swagger)
 
-GET /api/locals/
+GET /api/teams/
+→ Récupère toutes les équipes
 
+GET /api/teams?open=true
+→ Récupère les équipes ouvertes (moins de 5 joueurs)
 
-POST /api/locals/
+GET /api/teams/:id
+→ Récupère les infos d’une équipe par son ID
+
+POST /api/teams/
 {
-    "nom": "local 203",
-    "tempMoy": "24",
-    "carte": "exemple.com/image"
+  "nom": "Les Guerriers",
+  "logo": "https://exemple.com/logo.png"
 }
+→ Crée une nouvelle équipe
 
-PUT /api/locals/:id
+POST /api/teams/:id/join
+→ Le joueur connecté rejoint l’équipe (ajouté dans l’équipe + joueur.team_id mis à jour)
 
-DELETE /api/locals/:id
+PATCH /api/joueurs/me/team
+{
+  "team_id": "ObjectId"
+}
+→ Met à jour le joueur connecté en lui assignant une équipe (modifie joueur.team_id)
+
+DELETE /api/teams/:id/leave
+→ Le joueur connecté quitte son équipe (optionnel)
+
+
+GET /api/tournois/:id/teams
+→ Liste des équipes inscrites dans un tournoi
+
+POST /api/tournois/:id/teams
+{
+  "team_id": "ObjectId"
+}
+→ Inscrit une équipe dans le tournoi (création dans la collection d’inscription)
+
+DELETE /api/tournois/:id/teams/:teamId
+→ Retire une équipe du tournoi
+
 
 
 Principes REST 
