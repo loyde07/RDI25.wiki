@@ -26,8 +26,7 @@
 ![image](https://github.com/user-attachments/assets/67ee9805-f09f-4ab6-b25e-5ada9abd7b5c)
 
 
-![image](https://github.com/user-attachments/assets/b643b424-8126-4f11-9557-1a39d6f39246)
-
+![image](https://github.com/user-attachments/assets/dd044923-60cf-41bb-b145-1b64c1b4c6a7)
 
 ## 2.2 Résumé du fonctionnement général de l'application (idéalement avec un schéma)
 
