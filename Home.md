@@ -5,7 +5,7 @@
 Nom | Pseudo Github | US personnelle décrite | US personelle implémentée 
 --- | ------------- | ---------- | -------------- 
 Macedon Raisa | Raimanta-215 | [US25-PERSO RAISA](https://github.com/loyde07/RDI25/wiki/US25‐PERSO‐Raisa-:--Gestion-des-équipes) 
-Diallo Alhssanesanee | Hassan-Mumu | [Lien US] | [Lien US] 
+Diallo Alhssanesanee | Hassan-Mumu | [USR04-PERSO HASSAN](https://github.com/loyde07/RDI25/wiki/Us-Perso-‐-modifier-le-profil) | [Lien US] 
 Mayala Luneko Loyde | loyde07 | [Lien US] | [Lien US] 
 Pierrad Marie | Marry3005| [Lien US] | [Lien US] 
 
