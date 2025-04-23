@@ -31,7 +31,7 @@ Fournir également (probablement dans le gestionnaire de tâches) avant d'implé
 
 US Marie : https://github.com/loyde07/RDI25/wiki/US-perso:-Arbre-de-Tournois
 
-US Raisa : [US‐PERSO‐Raisa-:--création-d'un-équipe-ou-affiliation](https://github.com/loyde07/RDI25/wiki/US‐PERSO‐Raisa-:--création-d'un-équipe-ou-affiliation)
+US Raisa : [US25‐PERSO‐Raisa-:Gestion des équipes](https://github.com/loyde07/RDI25/wiki/US25%E2%80%90PERSO%E2%80%90Raisa-:--Gestion-des-%C3%A9quipes)
 
 US Loyde : https://github.com/loyde07/RDI25/wiki/US-perso-:-affichage-et-d%C3%A9tail-d'une-%C3%A9quipe
 
