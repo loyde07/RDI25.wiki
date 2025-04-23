@@ -1,4 +1,4 @@
-##  US216 – En tant qu’administrateur, je veux pouvoir gérer les équipes afin d’assurer le bon déroulement du tournoi.
+##  US25 – En tant qu’administrateur, je veux pouvoir gérer les équipes afin d’assurer le bon déroulement du tournoi.
 
 ###  Objectif et valeur pour le client
 
