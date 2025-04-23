@@ -45,10 +45,5 @@ L'équipe sélectionnée est mise à jour (ou supprimée) en base de données av
 
 ###  US liées
 
-- US215 : En tant que joueur inscrit, je veux pouvoir créer ou rejoindre une équipe
-- US217 : En tant qu’administrateur, je veux pouvoir inscrire une équipe à un tournoi (future US)
-- US218 : En tant qu’administrateur, je veux pouvoir filtrer les équipes ouvertes, complètes, etc.
-
----
-
-Tu veux que je t’ajoute aussi les critères de validation sous forme de scénarios (Given / When / Then) ou d'une checklist ?
+- US24 : En tant que joueur inscrit, je veux pouvoir créer ou rejoindre une équipe
+- US23 : En tant que admin, je veux pouvoir supprimer ou mettre à jour une équipe
