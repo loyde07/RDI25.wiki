@@ -29,8 +29,9 @@ Elle commence au moment où le visiteur clique sur le logo d’une équipe affic
 Elle se termine lorsque le visiteur fini de consulter les détails affichés de l’équipe sélectionnée et peut librement revenir ou changer de sélection via le carrousel
 
 ### **Références aux autres US liées**
-US-01 : Affichage du carrousel des équipes (prérequis).
-US-02 : Navigation dans le carrousel via les flèches directionnelles
+`US-01` : Affichage du carrousel des équipes (prérequis).
+
+`US-02` : Navigation dans le carrousel via les flèches directionnelles
 
 ## Critères d’acceptation :
 
