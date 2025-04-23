@@ -64,7 +64,7 @@ afin de mieux connaître sa composition.
 
 **Critères d’acceptation :**
 
-* Le nom et le logo de l’équipe doivent apparaître clairement.
+* Le nom et le logo de l’équipe doivent apparaître clairement. Si une équipe n'a pas de logo, un logo par défaut est implémenté
 * Tous les membres doivent être listés avec leur prénom, nom et école.
 * Les données affichées doivent correspondre exactement à celles de l’équipe sélectionnée.
 
