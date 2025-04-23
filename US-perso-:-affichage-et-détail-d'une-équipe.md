@@ -123,7 +123,7 @@ Librairies : React, Tailwind CSS, CSS personnalisé
 Durée : +/- 6-7h
 Complexité : moyenne 
 
-## Vidéo explicatifs 
+## Vidéo explicatif
 
  
  
