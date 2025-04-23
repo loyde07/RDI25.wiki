@@ -56,7 +56,7 @@ Le visiteur voit le carrousel avec plusieurs équipes. Il clique sur une équipe
 
 Il y a le carrousel interactif (circulaire 3D), lieu dans lequel on va cliquer pour avoir les infos de l'équipe
 
-* **La fiche détail d'une team : **
+* **La fiche détail d'une team :**
 
 ![Capture d'écran 2025-04-24 000742](https://github.com/user-attachments/assets/0f8f9b9a-9c86-4048-9fd1-732f7b4937e5)
 ![Capture d'écran 2025-04-24 001055](https://github.com/user-attachments/assets/79bb2a1e-377a-4e11-b3f1-603710928256)
@@ -65,7 +65,7 @@ Il y a le nom et le logo de l'équipe (ou celui par défaut), ainsi que les info
 
 ## Tâches Techniques 
 
-***Récupération des équipes**
+**Récupération des équipes**
 
 Description : Récupérer toutes les équipes depuis l’API backend au chargement du composant React.
 
@@ -95,7 +95,7 @@ Base de données : Collections teams (avec référence à joueurs), joueurs (ave
 
 Librairies : Axios, Mongoose (populate)
 
-***Affichage des joueurs**
+**Affichage des joueurs**
 
 Description : Afficher la liste des joueurs avec leurs prénoms, noms, et écoles respectives.
 
@@ -105,13 +105,13 @@ Librairies : React JSX
 
 Traitement : Utilisation de joueur.ecole_id?.nom (grâce au populate côté backend)
 
-***Gestion des logos manquants**
+**Gestion des logos manquants**
 
 Description : Si une équipe n’a pas de logo défini, afficher une image par défaut (/val.png placée dans le dossier public).
 
 Librairies : React (conditionnelle), HTML statique
 
-Affichage stylisé de la fiche équipe
+**Affichage de la fiche équipe**
 
 Description : Afficher sous le carrousel une fiche détaillée contenant : nom de l’équipe, logo, membres, et école de chaque membre.
 
@@ -123,7 +123,7 @@ Librairies : React, Tailwind CSS, CSS personnalisé
 Durée : +/- 6-7h
 Complexité : moyenne 
 
-
+## Vidéo explicatifs 
 
  
  
