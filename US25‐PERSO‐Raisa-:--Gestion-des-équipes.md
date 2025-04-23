@@ -1,43 +1,54 @@
-## US215 En tant que joueur inscrit, je veux pouvoir créer ma team ou en rejoindre une existante afin de participer à des match.
+##  US216 – En tant qu’administrateur, je veux pouvoir gérer les équipes afin d’assurer le bon déroulement du tournoi.
 
-### Valeur du client
- 
-Permet aux joueurs de s’organiser avant un tournoi :
+###  Objectif et valeur pour le client
 
-- Créer leur propre équipe (flexibilité, autonomie)
+Permet à l’administrateur d’avoir une vision claire et un contrôle total sur la composition des équipes :
 
-- Rejoindre une équipe déjà existante (rapidité, entraide)
+- Corriger les erreurs ou doublons
+- Supprimer une équipe inactive ou incorrecte
+- Modifier le nom ou le logo d’une équipe sur demande
+- Ajuster la composition d’une équipe (ajout, retrait de joueurs)
+- Faciliter l’inscription des équipes dans un tournoi
 
-- Préparer la participation aux tournois (condition préalable)
+Cela garantit une gestion fluide, propre et équitable des équipes, essentielle à la bonne organisation du tournoi.
 
-Cela renforce l’engagement, la préparation des compétitions et donne vie à l’écosystème eSport de la plateforme.
+---
 
+###  Description textuelle complète
 
+Cette fonctionnalité permet à un utilisateur avec le rôle administrateur de :
 
-### Description textuelle
+- Afficher la liste de toutes les équipes, avec leurs détails (nom, logo, joueurs…)
+- Sélectionner une équipe et consulter ses informations en détail
+- Modifier le nom ou le logo d'une équipe
+- Ajouter ou retirer un ou plusieurs joueurs de l’équipe (dans la limite de 5 joueurs max)
+- Supprimer une équipe entièrement
+- Voir l’équipe associée à chaque joueur (en lecture ou dans le détail)
 
-[analyse US](https://github.com/loyde07/RDI25/issues/14)
+La modification ne prend effet qu’après confirmation par l’admin ("Enregistrer les modifications").
 
-Description textuelle claire et complète
-Cette fonctionnalité permet à un joueur authentifié de :
+Une interface visuelle claire (formulaire avec champs modifiables et bouton “ Retirer joueur”) permet une gestion fluide des membres d’une équipe.
 
-- Créer une équipe s’il n’en a pas encore :
+---
 
-    - Il renseigne un nom d’équipe (unique), un logo (optionnel), et devient automatiquement membre (et éventuellement capitaine).
+###  Début de la fonctionnalité
 
-- Rejoindre une équipe existante, affichée dans une liste si elle est ouverte et non complète.
+L'administrateur est connecté et navigue dans la section "Gestion des équipes".
 
-Une équipe ne peut contenir que 5 joueurs maximum.
+---
 
-L’objectif est de permettre aux joueurs de se constituer en équipes avant le début d’un tournoi, condition préalable à leur participation aux matchs (US liée).
+###  Fin attendue
 
- **Début de la fonctionnalité** :
-Le joueur est connecté à son compte et ne fait partie d'aucune équipe.
+L'équipe sélectionnée est mise à jour (ou supprimée) en base de données avec ses nouvelles informations, les joueurs associés sont correctement liés, et l'ensemble est cohérent dans l'interface.
 
- **Fin attendue** :
-Le joueur est désormais lié à une équipe (soit en tant que créateur, soit en tant que membre),
+---
 
-L'équipe est mise à jour dans la base, et visible dans le profil du joueur.
+###  US liées
 
+- US215 : En tant que joueur inscrit, je veux pouvoir créer ou rejoindre une équipe
+- US217 : En tant qu’administrateur, je veux pouvoir inscrire une équipe à un tournoi (future US)
+- US218 : En tant qu’administrateur, je veux pouvoir filtrer les équipes ouvertes, complètes, etc.
 
-### Maquette
+---
+
+Tu veux que je t’ajoute aussi les critères de validation sous forme de scénarios (Given / When / Then) ou d'une checklist ?
