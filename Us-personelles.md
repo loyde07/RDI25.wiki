@@ -35,7 +35,7 @@ US Raisa : [US25‐PERSO‐Raisa-:Gestion des équipes](https://github.com/loyde
 
 US Loyde : https://github.com/loyde07/RDI25/wiki/US-perso-:-affichage-et-d%C3%A9tail-d'une-%C3%A9quipe
 
-US Hassan : https://github.com/loyde07/RDI25/wiki/US‐PERSO‐USR04‐-En-tant-que-joueur,-je-souhaite-modifier-mes-informations-afin-de-garder-mon-profil-à-jour
+US Hassan : https://github.com/loyde07/RDI25/wiki/Us-Perso-‐-modifier-le-profil
 
 
 
