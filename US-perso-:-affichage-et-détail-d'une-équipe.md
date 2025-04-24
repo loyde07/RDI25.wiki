@@ -124,6 +124,6 @@ Durée : +/- 6-7h
 Complexité : moyenne 
 
 ## Vidéo explicatif
-https://youtu.be/WFLgQPg10Rw
+[Vidéo US Perso de Loyde](https://youtu.be/WFLgQPg10Rw)
  
  
