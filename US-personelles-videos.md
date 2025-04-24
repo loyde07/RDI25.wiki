@@ -21,4 +21,4 @@ Elle doit contenir dans cet ordre :
 
 [video demo brève US-PERSO Raisa](https://youtu.be/UmCJOQ0KPoY)
 [Video demo US-PERSO Hassan](https://youtu.be/KO1VhCqbbTM)
-[Vidéo demo usperso Loyde](https://youtu.be/WFLgQPg10Rw)
+[Vidéo démo US-PERSO de Loyde](https://youtu.be/WFLgQPg10Rw)
