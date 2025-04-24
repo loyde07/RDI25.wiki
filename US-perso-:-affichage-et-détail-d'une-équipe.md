@@ -1,6 +1,5 @@
 US PERSO de Mayala-Luneko Loyde
-
-## Us perso : 
+ 
 
 ## US-03 — En tant que visiteur, je souhaite pouvoir visualiser différentes équipes afin de consulter rapidement les membres et la composition de chacune.
 
