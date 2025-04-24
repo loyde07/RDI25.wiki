@@ -14,6 +14,8 @@ Lorsque le visiteur cliquera sur le bouton tournois il verra l'arbre des tournoi
 
 # Visuelle
 
+<img width="535" alt="image" src="https://github.com/user-attachments/assets/9c797e17-fc5f-4498-8d9d-833fdeb1e37b" />
+
 
 # Critère d'acceptation (scénario)
 
