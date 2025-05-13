@@ -61,6 +61,31 @@ _[Lien vers le code de test produit par l'étudiant]_
 
 _[Nombre de tests réalisés, avec des Tableaux de valeurs input/output utilisés pour comprendre la philosophie des tests]_
 
+Approche propre en MERN front avec Vitest + React Testing Library
+Objectif :
+Tu veux tester des fonctions comme :
+
+ajouterJoueurDansEquipe
+
+toggleSuppression
+
+handleUpdate
+
+Méthode :
+
+Extraire les fonctions internes pour pouvoir les tester seules.
+
+Utiliser jest.mock() (ou vi.mock() dans Vitest) pour simuler axios, toast, etc.
+
+
+
+Cible | Ce que tu testes | Méthode
+-- | -- | --
+Fonctions pures | Logique interne (toggleSuppression) | Isolation pur
+Fonctions asynchrones | Cas succès / erreur avec axios mocké | Mock axios, toast
+Pas de DOM | Jamais render(), pas de screen | Unitaire only
+
+
 ## 4.2 Etudiant 2
 
 ## 4.3 Etudiant 3
