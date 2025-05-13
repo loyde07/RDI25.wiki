@@ -86,6 +86,21 @@ Fonctions asynchrones | Cas succès / erreur avec axios mocké | Mock axios, toa
 Pas de DOM | Jamais render(), pas de screen | Unitaire only
 
 
+
+
+Comportement à mocker/observer | Méthode
+-- | --
+Appel de axios.patch | Mock et vérifier appel avec params corrects
+Appel de toast.success | Mock et vérifier qu'il est appelé avec "Joueur ajouté !"
+Appel de toast.error | Mock et vérifier en cas d'erreur API
+Appel de console.error | Mock et vérifier en cas d'erreur API
+Mise à jour de setForm | Mock et vérifier que le joueur est ajouté à form.joueurs
+Réinitialisation de joueurSelectionne | Vérifier que c'est remis à null
+Fermeture de setShowAddPlayer | Vérifier que c'est mis à false
+
+
+
+
 ## 4.2 Etudiant 2
 
 ## 4.3 Etudiant 3
