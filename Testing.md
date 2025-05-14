@@ -57,6 +57,11 @@ INDIVIDUEL
 
 _[Bilan personnel de la réalisation des tests, ce que l'étudiant a testé.]_
 
+### Coverage 
+
+![image](https://github.com/user-attachments/assets/8c6b05af-3254-456d-95d5-2075f5742329)
+
+
 ### Test unitaires sur les composants de updateTeam
 Fonction | Cas testé | Entrée | Sortie attendue / Comportement
 -- | -- | -- | --
