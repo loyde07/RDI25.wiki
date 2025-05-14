@@ -57,48 +57,79 @@ INDIVIDUEL
 
 _[Bilan personnel de la réalisation des tests, ce que l'étudiant a testé.]_
 
-_[Lien vers le code de test produit par l'étudiant]_
+### Test unitaires sur les composants de updateTeam
+Fonction | Cas testé | Entrée | Sortie attendue / Comportement
+-- | -- | -- | --
+ajouterJoueurAListe | Ajouter joueur non présent | Liste: ['1'], Joueur: '2' | ['1', '2']
+ajouterJoueurAListe | Ajouter joueur déjà présent (doit throw) | Liste: ['1'], Joueur: '1' | Erreur : "Joueur déjà présent"
+retirerJoueurDeListe | Retirer joueur existant | Liste: ['1', '2'], Joueur: '1' | ['2']
+retirerJoueurDeListe | Retirer joueur inexistant (doit throw) | Liste: ['1'], Joueur: '3' | Erreur : "Joueur introuvable"
+toggleSuppressionLogic | Ajouter joueur non marqué | Liste: [], Joueur: '1' | ['1']
+toggleSuppressionLogic | Retirer joueur déjà marqué | Liste: ['1'], Joueur: '1' | []
+ajouterJoueurDansEquipe | Ajout joueur et mise à jour form / UI | API, teamId, joueur {id}, mocks de setForm etc. | API PATCH appelé, UI mise à jour, setForm, setShowAddPlayer, etc.
+handleUpdateTeam | Met à jour team, joueurs, rafraîchit le form et données | API, teamId, form, joueurs à retirer | PATCH puis GET API appelés, form et data mis à jour
+toggleJoueurASupprimer | Ajouter joueur non présent dans la liste | Liste: ['1'], Joueur: '2' | setJoueursÀRetirer(['1', '2'])
+toggleJoueurASupprimer | Empêche ajout si joueur déjà présent (log erreur) | Liste: ['1'], Joueur: '1' | Console erreur, setJoueursÀRetirer non appelé
+toggleJoueurASupprimer | Erreur claire si joueurId invalide (undefined) | Liste: ['1'], Joueur: undefined | Console erreur, setJoueursÀRetirer non appelé
 
-_[Nombre de tests réalisés, avec des Tableaux de valeurs input/output utilisés pour comprendre la philosophie des tests]_
+### Test unitaires sur la barre de recherche des joueurs
+Fonction | Cas testé | Entrée | Sortie attendue / Comportement | Type de test
+-- | -- | -- | -- | --
+rechercherJoueurs | Succès normal | 'Player' | Retourne [{ _id: '1', pseudo: 'Player1' }, ...] | Normal
+rechercherJoueurs | Échec API | 'Player' | Lève erreur : 'Erreur API' | Erreur
+rechercherJoueurs | Recherche vide (ne devrait pas appeler API, à sécuriser côté front) | '' | Peut être bloqué côté estRechercheValide (ne pas lancer API) | Extrême (vide)
+rechercherJoueurs | Recherche espace seul (même comportement que vide) | '    ' | Idem, bloqué par estRechercheValide | Extrême (vide)
+rechercherJoueurs | Recherche caractères spéciaux | '@#$%^' | Selon API : soit retour vide, soit erreur filtrée | Extrême
+rechercherJoueurs | Recherche longue (> 100 caractères) | 'a'.repeat(150) | Doit soit être bloqué par validation avancée, soit renvoyer vide | Extrême
+rechercherJoueurs | Recherche très courte (1 lettre) | 'a' | Comportement à valider (retourne beaucoup de résultats ou bloqué ?) | Extrême
+rechercherJoueurs | Recherche avec accents ou majuscules | 'Équipe' ou 'JOUEUR' | Doit fonctionner (selon backend), vérifier normalisation/casse | Norme / I18n
+estRechercheValide | Vide | '' | false | Normal
+estRechercheValide | Uniquement espaces | '     ' | false | Normal
+estRechercheValide | Texte normal | 'test' | true | Normal
+estRechercheValide | Texte avec espaces autour | '   joueur   ' | true | Normal
+estRechercheValide | Texte avec caractères spéciaux | '@#$%' | true (car non vide, mais à sécuriser côté API) | Extrême
+estRechercheValide | Texte très long (> 100 caractères) | 'a'.repeat(150) | true (car non vide, à gérer côté API ou validation avancée front) | Extrême
 
-Approche propre en MERN front avec Vitest + React Testing Library
-Objectif :
-Tu veux tester des fonctions comme :
+### Test unitaires et d'intégration sur le upload des photos
+Fonction | Cas testé | Entrée | Comportement attendu | Type de test
+-- | -- | -- | -- | --
+uploadLogo | Succès standard | Fichier valide | Retourne chemin (/uploads/logo.png) | Unitaire
+uploadLogo | Aucun fichier | null ou undefined | Retourne undefined, aucun appel API | Extrême
+uploadLogo | Erreur API simulée | Fichier valide | Lève erreur 'Erreur lors de l'upload du logo', toast affiché | Erreur
+uploadLogo (intégration) | Envoi correct avec bon header & FormData | Fichier valide | Appel API avec multipart/form-data et fichier bien envoyé (logo) | Intégration
+uploadLogo (intégration) | Vérifie présence du fichier dans le FormData | Fichier valide | Le FormData contient bien l'entrée clé logo avec le fichier | Intégration
+uploadLogo (intégration) | Aucun fichier (cas extrême) | undefined | Aucun appel API, retourne undefined | Extrême (Front)
+uploadLogo (intégration) | Échec API (réseau, serveur) | Fichier valide | Lève l'erreur personnalisée, toast appelé | Intégration/Erreur
 
-ajouterJoueurDansEquipe
+### Test pour rejoindre une Team
+Fonction | Cas testé | Entrée | Comportement attendu | Type
+-- | -- | -- | -- | --
+validerSelectionEquipe | Équipe valide sélectionnée | Liste d'équipes, id existant | Aucun throw | Validation
+validerSelectionEquipe | Aucun id sélectionné | Liste d'équipes, '' | Throw 'Aucune équipe sélectionnée' | Validation Erreur
+validerSelectionEquipe | ID inexistant | Liste d'équipes, id inexistant (999) | Throw 'Équipe invalide sélectionnée' | Validation Erreur
+genererOptionsEquipes | Transforme correctement | Liste d'équipes | Retourne tableau { label, value } | Unitaire
+genererOptionsEquipes | Paramètre invalide | 'not an array' | Throw 'Paramètre invalide : teams doit être un tableau' | Validation Erreur
+fetchTeams | Succès récupération | URL valide | Retourne data ([{ _id, nom }]) | Intégration
+fetchTeams | Erreur API | URL invalide ou serveur down | Throw personnalisé 'Erreur lors de la récupération des équipes : Erreur API' | Erreur
+rejoindreEquipe | Succès PATCH | API, teamId, playerId | Appel PATCH, aucune erreur | Intégration
+rejoindreEquipe | Erreur API | API, teamId, playerId | Throw 'Erreur lors de la tentative de rejoindre l'équipe : Erreur API' | Erreur
+ajouterJoueurDansEquipe | Ajout joueur réussi | API, teamId, joueur, callbacks | Appel PATCH, toast success, reset forms | Intégration
+ajouterJoueurDansEquipe | Échec ajout joueur | API, teamId, joueur, callbacks | Toast error 'Erreur lors de l'ajout du joueur' | Intégration/Erreur
+handleUpdateTeam | Mise à jour avec succès | API, teamId, form, joueursÀRetirer, callbacks | Appel PATCH, toast success, rafraîchissement des states | Intégration
+handleUpdateTeam | Échec mise à jour équipe | API, teamId, form, joueursÀRetirer, callbacks | Toast error 'Erreur lors de la mise à jour' | Intégration/Erreur
+toggleJoueurASupprimer | Toggle suppression joueur dans liste | joueursÀRetirer, joueurId, callback | Appelle setJoueursÀRetirer correctement | Unitaire
+toggleJoueurASupprimer | Cas extrême : entrée invalide (null) + simulateur d'erreur | null, joueurId, callback qui throw | Toast error avec message personnalisé | Extrême
 
-toggleSuppression
-
-handleUpdate
-
-Méthode :
-
-Extraire les fonctions internes pour pouvoir les tester seules.
-
-Utiliser jest.mock() (ou vi.mock() dans Vitest) pour simuler axios, toast, etc.
-
-
-
-Cible | Ce que tu testes | Méthode
--- | -- | --
-Fonctions pures | Logique interne (toggleSuppression) | Isolation pur
-Fonctions asynchrones | Cas succès / erreur avec axios mocké | Mock axios, toast
-Pas de DOM | Jamais render(), pas de screen | Unitaire only
-
-
-
-
-Comportement à mocker/observer | Méthode
--- | --
-Appel de axios.patch | Mock et vérifier appel avec params corrects
-Appel de toast.success | Mock et vérifier qu'il est appelé avec "Joueur ajouté !"
-Appel de toast.error | Mock et vérifier en cas d'erreur API
-Appel de console.error | Mock et vérifier en cas d'erreur API
-Mise à jour de setForm | Mock et vérifier que le joueur est ajouté à form.joueurs
-Réinitialisation de joueurSelectionne | Vérifier que c'est remis à null
-Fermeture de setShowAddPlayer | Vérifier que c'est mis à false
-
-
+### Test pour créer ou rejoindre une Team
+Cas testé | Entrée | Comportement attendu | Type
+-- | -- | -- | --
+Nom vide | '' | Appelle axios.post, appelle axios.patch, user devient capitaine | Cas extrême accepté (nom vide)
+Nom très long (256 caractères) | 'A'.repeat(256) | Appelle axios.post, création réussie | Cas extrême (longueur)
+Nom avec caractères spéciaux | 'Équipe_@#$_2025' | Appelle axios.post, création réussie | Cas extrême (caractères)
+Nom classique | 'TeamPhoenix' | Appelle axios.post, création réussie | Cas standard
+Admin crée une équipe | User admin | Appelle axios.post, PAS de axios.patch, PAS d'updateProfile | Cas particulier admin
+Erreur équipe existante | Nom d'équipe déjà existante (simulateur API) | Throw générique, toast spécifique 'Ce nom d’équipe est déjà utilisé' | Erreur spécifique
+Erreur générique | Toute autre erreur API | Throw générique, toast générique 'Erreur lors de la création de l’équipe. Veuillez réessayer...' | Erreur générique
 
 
 ## 4.2 Etudiant 2
