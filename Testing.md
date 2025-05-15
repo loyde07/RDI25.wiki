@@ -73,20 +73,6 @@ Erreur équipe existante | Nom d'équipe déjà existante (simulateur API) | Thr
 Erreur générique | Toute autre erreur API | Throw générique, toast générique 'Erreur lors de la création de l’équipe. Veuillez réessayer...' | Erreur générique
 
 
-### Test unitaires sur les composants de updateTeam
-Fonction | Cas testé | Entrée | Sortie attendue / Comportement
--- | -- | -- | --
-ajouterJoueurAListe | Ajouter joueur non présent | Liste: ['1'], Joueur: '2' | ['1', '2']
-ajouterJoueurAListe | Ajouter joueur déjà présent (doit throw) | Liste: ['1'], Joueur: '1' | Erreur : "Joueur déjà présent"
-retirerJoueurDeListe | Retirer joueur existant | Liste: ['1', '2'], Joueur: '1' | ['2']
-retirerJoueurDeListe | Retirer joueur inexistant (doit throw) | Liste: ['1'], Joueur: '3' | Erreur : "Joueur introuvable"
-toggleSuppressionLogic | Ajouter joueur non marqué | Liste: [], Joueur: '1' | ['1']
-toggleSuppressionLogic | Retirer joueur déjà marqué | Liste: ['1'], Joueur: '1' | []
-ajouterJoueurDansEquipe | Ajout joueur et mise à jour form / UI | API, teamId, joueur {id}, mocks de setForm etc. | API PATCH appelé, UI mise à jour, setForm, setShowAddPlayer, etc.
-handleUpdateTeam | Met à jour team, joueurs, rafraîchit le form et données | API, teamId, form, joueurs à retirer | PATCH puis GET API appelés, form et data mis à jour
-toggleJoueurASupprimer | Ajouter joueur non présent dans la liste | Liste: ['1'], Joueur: '2' | setJoueursÀRetirer(['1', '2'])
-toggleJoueurASupprimer | Empêche ajout si joueur déjà présent (log erreur) | Liste: ['1'], Joueur: '1' | Console erreur, setJoueursÀRetirer non appelé
-toggleJoueurASupprimer | Erreur claire si joueurId invalide (undefined) | Liste: ['1'], Joueur: undefined | Console erreur, setJoueursÀRetirer non appelé
 
 ### Test unitaires sur la barre de recherche des joueurs
 Fonction | Cas testé | Entrée | Sortie attendue / Comportement | Type de test
@@ -105,6 +91,37 @@ estRechercheValide | Texte normal | 'test' | true | Normal
 estRechercheValide | Texte avec espaces autour | '   joueur   ' | true | Normal
 estRechercheValide | Texte avec caractères spéciaux | '@#$%' | true (car non vide, mais à sécuriser côté API) | Extrême
 estRechercheValide | Texte très long (> 100 caractères) | 'a'.repeat(150) | true (car non vide, à gérer côté API ou validation avancée front) | Extrême
+
+### Test unitaires sur les composants de updateTeam
+Fonction | Cas testé | Entrée | Sortie attendue / Comportement
+-- | -- | -- | --
+ajouterJoueurAListe | Ajouter joueur non présent | Liste: ['1'], Joueur: '2' | ['1', '2']
+ajouterJoueurAListe | Ajouter joueur déjà présent (doit throw) | Liste: ['1'], Joueur: '1' | Erreur : "Joueur déjà présent"
+retirerJoueurDeListe | Retirer joueur existant | Liste: ['1', '2'], Joueur: '1' | ['2']
+retirerJoueurDeListe | Retirer joueur inexistant (doit throw) | Liste: ['1'], Joueur: '3' | Erreur : "Joueur introuvable"
+toggleSuppressionLogic | Ajouter joueur non marqué | Liste: [], Joueur: '1' | ['1']
+toggleSuppressionLogic | Retirer joueur déjà marqué | Liste: ['1'], Joueur: '1' | []
+ajouterJoueurDansEquipe | Ajout joueur et mise à jour form / UI | API, teamId, joueur {id}, mocks de setForm etc. | API PATCH appelé, UI mise à jour, setForm, setShowAddPlayer, etc.
+handleUpdateTeam | Met à jour team, joueurs, rafraîchit le form et données | API, teamId, form, joueurs à retirer | PATCH puis GET API appelés, form et data mis à jour
+toggleJoueurASupprimer | Ajouter joueur non présent dans la liste | Liste: ['1'], Joueur: '2' | setJoueursÀRetirer(['1', '2'])
+toggleJoueurASupprimer | Empêche ajout si joueur déjà présent (log erreur) | Liste: ['1'], Joueur: '1' | Console erreur, setJoueursÀRetirer non appelé
+toggleJoueurASupprimer | Erreur claire si joueurId invalide (undefined) | Liste: ['1'], Joueur: undefined | Console erreur, setJoueursÀRetirer non appelé
+### Test unitaires sur les composants de updateTeam
+Fonction | Cas testé | Entrée | Sortie attendue / Comportement
+-- | -- | -- | --
+ajouterJoueurAListe | Ajouter joueur non présent | Liste: ['1'], Joueur: '2' | ['1', '2']
+ajouterJoueurAListe | Ajouter joueur déjà présent (doit throw) | Liste: ['1'], Joueur: '1' | Erreur : "Joueur déjà présent"
+retirerJoueurDeListe | Retirer joueur existant | Liste: ['1', '2'], Joueur: '1' | ['2']
+retirerJoueurDeListe | Retirer joueur inexistant (doit throw) | Liste: ['1'], Joueur: '3' | Erreur : "Joueur introuvable"
+toggleSuppressionLogic | Ajouter joueur non marqué | Liste: [], Joueur: '1' | ['1']
+toggleSuppressionLogic | Retirer joueur déjà marqué | Liste: ['1'], Joueur: '1' | []
+ajouterJoueurDansEquipe | Ajout joueur et mise à jour form / UI | API, teamId, joueur {id}, mocks de setForm etc. | API PATCH appelé, UI mise à jour, setForm, setShowAddPlayer, etc.
+handleUpdateTeam | Met à jour team, joueurs, rafraîchit le form et données | API, teamId, form, joueurs à retirer | PATCH puis GET API appelés, form et data mis à jour
+toggleJoueurASupprimer | Ajouter joueur non présent dans la liste | Liste: ['1'], Joueur: '2' | setJoueursÀRetirer(['1', '2'])
+toggleJoueurASupprimer | Empêche ajout si joueur déjà présent (log erreur) | Liste: ['1'], Joueur: '1' | Console erreur, setJoueursÀRetirer non appelé
+toggleJoueurASupprimer | Erreur claire si joueurId invalide (undefined) | Liste: ['1'], Joueur: undefined | Console erreur, setJoueursÀRetirer non appelé
+
+
 
 ### Test unitaires et d'intégration sur le upload des photos
 Fonction | Cas testé | Entrée | Comportement attendu | Type de test
