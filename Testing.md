@@ -61,6 +61,17 @@ _[Bilan personnel de la réalisation des tests, ce que l'étudiant a testé.]_
 
 ![image](https://github.com/user-attachments/assets/8c6b05af-3254-456d-95d5-2075f5742329)
 
+### Test pour créer ou rejoindre une Team
+Cas testé | Entrée | Comportement attendu | Type
+-- | -- | -- | --
+Nom vide | '' | Appelle axios.post, appelle axios.patch, user devient capitaine | Cas extrême accepté (nom vide)
+Nom très long (256 caractères) | 'A'.repeat(256) | Appelle axios.post, création réussie | Cas extrême (longueur)
+Nom avec caractères spéciaux | 'Équipe_@#$_2025' | Appelle axios.post, création réussie | Cas extrême (caractères)
+Nom classique | 'TeamPhoenix' | Appelle axios.post, création réussie | Cas standard
+Admin crée une équipe | User admin | Appelle axios.post, PAS de axios.patch, PAS d'updateProfile | Cas particulier admin
+Erreur équipe existante | Nom d'équipe déjà existante (simulateur API) | Throw générique, toast spécifique 'Ce nom d’équipe est déjà utilisé' | Erreur spécifique
+Erreur générique | Toute autre erreur API | Throw générique, toast générique 'Erreur lors de la création de l’équipe. Veuillez réessayer...' | Erreur générique
+
 
 ### Test unitaires sur les composants de updateTeam
 Fonction | Cas testé | Entrée | Sortie attendue / Comportement
@@ -125,16 +136,7 @@ handleUpdateTeam | Échec mise à jour équipe | API, teamId, form, joueursÀRet
 toggleJoueurASupprimer | Toggle suppression joueur dans liste | joueursÀRetirer, joueurId, callback | Appelle setJoueursÀRetirer correctement | Unitaire
 toggleJoueurASupprimer | Cas extrême : entrée invalide (null) + simulateur d'erreur | null, joueurId, callback qui throw | Toast error avec message personnalisé | Extrême
 
-### Test pour créer ou rejoindre une Team
-Cas testé | Entrée | Comportement attendu | Type
--- | -- | -- | --
-Nom vide | '' | Appelle axios.post, appelle axios.patch, user devient capitaine | Cas extrême accepté (nom vide)
-Nom très long (256 caractères) | 'A'.repeat(256) | Appelle axios.post, création réussie | Cas extrême (longueur)
-Nom avec caractères spéciaux | 'Équipe_@#$_2025' | Appelle axios.post, création réussie | Cas extrême (caractères)
-Nom classique | 'TeamPhoenix' | Appelle axios.post, création réussie | Cas standard
-Admin crée une équipe | User admin | Appelle axios.post, PAS de axios.patch, PAS d'updateProfile | Cas particulier admin
-Erreur équipe existante | Nom d'équipe déjà existante (simulateur API) | Throw générique, toast spécifique 'Ce nom d’équipe est déjà utilisé' | Erreur spécifique
-Erreur générique | Toute autre erreur API | Throw générique, toast générique 'Erreur lors de la création de l’équipe. Veuillez réessayer...' | Erreur générique
+
 
 
 ## 4.2 Etudiant 2
