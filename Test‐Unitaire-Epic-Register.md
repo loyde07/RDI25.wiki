@@ -16,9 +16,9 @@ Pour l'écriture des tests, la librairie `React Testing Library`, pour créer de
 ### 1. Nombre de tests exécutés
 
 Au total, **112 tests uitaires** ont été exécutés avec succès sur trois fichier de test:
-- `LoginPage.test.jsx`: 6 tests
-- `SignUpPage.test.jsx`: 21 tests
-- `EditProfile.test.jsx`: 85 tests
+- [LoginPage.test.jsx](web_frontend/src/pages/LoginPage.test.jsx) : 6 tests    
+- [SignUpPage.test.jsx](web_frontend/src/pages/SignUpPage.test.jsx) : 21 tests
+- [EditProfile.test.jsx](web_frontend/src/pages/EditProfile.test.jsx) : 85 tests
 
 Tout les tets sont passés sans échec **112/112**
 
