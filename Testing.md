@@ -157,7 +157,7 @@ toggleJoueurASupprimer | Cas extrême : entrée invalide (null) + simulateur d'e
 
 
 ## 4.2 Etudiant 2
-
+Hassan: [Rapport de Test](https://github.com/loyde07/RDI25/wiki/Test‐Unitaire-Epic-Register)
 ## 4.3 Etudiant 3
 
 ## 4.4 Etudiant 4
