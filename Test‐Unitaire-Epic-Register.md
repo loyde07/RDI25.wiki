@@ -1,3 +1,6 @@
+# Rapport test unitaire | Epic Register
+
+Intervenant: **Ali Diallo**, **Alhssanesanee Diallo**, **Hassan Diallo** et **Boubacar**
 
 ## Outil de test
 
@@ -105,7 +108,7 @@ Voici le tableau récapitulatif des tests unitaires pour le fichier `EditProfile
 | Tests mots de passe invalides (11 cas) | Ex: "", "Ab1!", "abcdef1!", "jean42" | Messages d'erreur spécifiques ("6 caractères min", "majuscule requise", etc.) | Error |
 | Annulation modification | Modification puis clic sur icône "ban" | Valeur réinitialisée, pas d'appel à `mockUpdateUser` | Success |
 
-### Détails des cas de test paramétriques :
+### Détails des cas de test(parce que c'était trop long à écrire monsieur svp 1€ :( ):
 
 **Noms (23 cas) :**
 - Valides : Noms avec traits d'union, espaces, accents (ex: "Jean-Pierre", "Müller")
