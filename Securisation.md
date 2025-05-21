@@ -48,21 +48,21 @@ ASPECTS LEGAUX
   - et quel impact de l'attaque qui résulterait de cette menace.  
 Classez ces menaces en fonction du risque.]
 
-### Authentification
 
 | **Élément**               | **Menace**                          | **Probabilité** | **Impact** | **Risque** |
 |---------------------------|------------------------------------|--------------|----------|-----------|
 | **JWT**                   | Vol de token (XSS)                | Moyenne       | Critique | **Élevé** |
 | **MongoDB**               | Injection NoSQL (via API non validée) | Élevée       | Critique | **Critique** |
 | **Routes non protégées**  | Accès non autorisé (ex: `/dashboard`) | Faible       | Élevé    | **Moyen** |
-| **`.env`**                | Fuite de secrets (GitHub)          | Moyenne       | Critique | **Élevé** |
+| **`.env`**                | Fuite de secrets (GitHub)          | Moyenne       | Critique | **Élevé** 
+| 
+
 
 
 ## 1.3 Contre-mesures
 
 [Pour chaque menace identifiée plus haut, quelle(s) contre-mesure(s) pourrait-on mettre en place?  Indiquez si vous l'avez implémentée ou non, et si oui : comment?  Décrivez brièvement les configurations mises en place.]
 
-### Authentification
 
 | **Menace**               | **Contre-mesure**                                                                 | **Implémenté ?** | **Détails** |
 |-------------------------|---------------------------------------------------------------------------------|----------------|------------|
@@ -103,8 +103,12 @@ Classez ces menaces en fonction du risque.]
 ### **Frontend** :  
   - Routes protégées (`ProtectedRoute`) et redirection des utilisateurs authentifiés (`RedirectAuthenticatedUser`).  
 ### **Backend** :  
-  - JWT sécurisés (`HttpOnly`, expiration 7 jours).  
+  - **Cookies sécurisés** :  
+  Les JWT ne sont accessibles que via `axios.defaults.withCredentials = true` (cookie `HttpOnly`), ce qui bloque les attaques XSS classiques.  
   - Mots de passe chiffrés (`bcrypt`) et retirés des réponses API.  
+  - **Gestion d'erreur** :  
+  Les erreurs API sont capturées et affichées sans exposer de détails techniques (ex: `error.response.data.message`).
+
 
 
 
