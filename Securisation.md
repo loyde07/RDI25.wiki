@@ -29,12 +29,13 @@ ASPECTS LEGAUX
 - et le serveur. ]
 
 
-### Authentification
-| **Élément**               | **Protection (C.I.D)** | **Risques principaux**                                                                 |
-|---------------------------|----------------------|-------------------------------------------------------------------------------------|
-| **État d'authentification** (`isAuthenticated`) | Intégrité | Falsification via manipulation manuelle (ex: modification des cookies/localStorage). |
-| **Données utilisateur** (`user`) | Confidentialité | Accès non autorisé si le store est exposé à des scripts tiers (XSS).               |
-| **Tokens/JWT**            | Confidentialité      | Stockage côté client uniquement via cookie `HttpOnly` (bonne pratique).             |
+| **Élément**               | **Protection (C.I.D)** | **Explications**                                                                 |
+|---------------------------|----------------------|-------------------------------------------------------------------------------|
+| **Jetons d'authentification (JWT)** | Confidentialité, Intégrité | Protégés via `HttpOnly`, `Secure`, et `sameSite=strict`. Clé secrète (`JWT_SECRET`) critique. |
+| **Mots de passe (DB)**    | Confidentialité      | Chiffrés avec `bcrypt`. Suppression côté client (`password: undefined`).       |
+| **Routes frontend**       | Intégrité            | Vérification systématique via `ProtectedRoute` et `RedirectAuthenticatedUser`. |
+| **Variables d'environnement** | Confidentialité | `.env` protégé (mais `JWT_SECRET` et credentials MongoDB exposés dans le code partagé). |
+
 
 ---
 
@@ -49,17 +50,26 @@ Classez ces menaces en fonction du risque.]
 
 ### Authentification
 
-| **Menace**                | **Probabilité** | **Impact** | **Contre-mesure implémentée**                          | **Améliorations possibles** |
-|--------------------------|--------------|----------|-----------------------------------------------------|---------------------------|
-| **Vol de session**       | Moyenne       | Élevé    | Cookies `HttpOnly` (bloque XSS).                     | Ajouter un délai d'inactivité pour déconnecter l'utilisateur. |
-| **Falsification d'état** | Faible        | Critique | Vérification côté serveur via `/checkAuth`.          | Chiffrement des données sensibles dans le store (ex: email). |
-| **Fuites de données**    | Moyenne       | Moyen    | Pas de stockage de mots de passe côté front.         | Supprimer les données du store au `logout`. |
+| **Élément**               | **Menace**                          | **Probabilité** | **Impact** | **Risque** |
+|---------------------------|------------------------------------|--------------|----------|-----------|
+| **JWT**                   | Vol de token (XSS)                | Moyenne       | Critique | **Élevé** |
+| **MongoDB**               | Injection NoSQL (via API non validée) | Élevée       | Critique | **Critique** |
+| **Routes non protégées**  | Accès non autorisé (ex: `/dashboard`) | Faible       | Élevé    | **Moyen** |
+| **`.env`**                | Fuite de secrets (GitHub)          | Moyenne       | Critique | **Élevé** |
+
 
 ## 1.3 Contre-mesures
 
 [Pour chaque menace identifiée plus haut, quelle(s) contre-mesure(s) pourrait-on mettre en place?  Indiquez si vous l'avez implémentée ou non, et si oui : comment?  Décrivez brièvement les configurations mises en place.]
 
 ### Authentification
+
+| **Menace**               | **Contre-mesure**                                                                 | **Implémenté ?** | **Détails** |
+|-------------------------|---------------------------------------------------------------------------------|----------------|------------|
+| **Vol de JWT**          | Cookies `HttpOnly` + `Secure` + `sameSite=strict`                              | Oui          | Bloque les attaques XSS/CSRF. |
+| **Injection NoSQL**     | Validation des entrées (manquante dans l'exemple)                              | Non          | À ajouter avec `express-validator`. |
+| **Fuites de `.env`**    | Fichier `.env` dans `.gitignore`                                               | Oui          | Mais clés partagées en clair dans le code (risque élevé). |
+| **Accès non autorisé**  | `ProtectedRoute` + vérification `isAuthenticated` et `isVerified`              | Oui          | Redirection vers `/login` ou `/verifyEmail`. |
 
 - **Cookies sécurisés** :  
   Les JWT ne sont accessibles que via `axios.defaults.withCredentials = true` (cookie `HttpOnly`), ce qui bloque les attaques XSS classiques.
@@ -78,6 +88,11 @@ Classez ces menaces en fonction du risque.]
 [Au quotidien, comment s'assurer que l'application n'est pas compromise?  Où trouver des informations (logs, monitoring, ...) Qui s'occuperait potentiellement de la surveillance et de la maintenance? Quel est votre interprétation des résultats et quelles mesures ont alors été mises en place ?]
 
 
+- **Monitoring** :  
+  - Logs des connexions (`lastLogin` dans MongoDB).  
+  - Vérification des accès API via middleware de logs (`morgan`).  
+
+
 ## 1.5 Diagramme de flux de données
 
 
@@ -85,9 +100,27 @@ Classez ces menaces en fonction du risque.]
 
 [Tout ce qui a été mis en place pour sécuriser l'application, le serveur, la DB, ... ]
 
+### **Frontend** :  
+  - Routes protégées (`ProtectedRoute`) et redirection des utilisateurs authentifiés (`RedirectAuthenticatedUser`).  
+### **Backend** :  
+  - JWT sécurisés (`HttpOnly`, expiration 7 jours).  
+  - Mots de passe chiffrés (`bcrypt`) et retirés des réponses API.  
+
+
+
+
 # 3. Validation de la sécurité
 
 [Avez-vous utilisé des outils de vérification de la sécurité de votre application?  Ou avez-vous demandé ou effectué un "pentest" de votre application, par ex. avec un autre groupe? ] 
+
+- **Tests manuels** :  
+  - Tentative d'accès à `/dashboard` sans token → redirection vers `/login`.  
+  - Test de fuite de JWT via XSS (bloqué par `HttpOnly`).  
+- **Outils** :  
+  - `npm audit` : vérification des vulnérabilités des dépendances.  
+  - **À faire** : Test OWASP ZAP pour injections/XSS.  
+
+
 
 # 4. Cadre légal
 
@@ -95,13 +128,40 @@ Classez ces menaces en fonction du risque.]
 
 [Présentation des contraintes légales s'appliquant à votre application]
 
+- **Données utilisateurs** :  
+  - Chiffrement des mots de passe (`bcrypt`).  
+  - Droit à l'oubli non implémenté (nécessite une route `DELETE /user`).  
+
+
 ## 4.2 Mise en oeuvre de ces contraintes
 
 [Explication de ce qui a été mis en place pour respecter le cadre légal dans le cadre de ce projet]
 
+- **Consentement** : Politique de confidentialité absente (à ajouter).  
+- **Minimisation des données** : Suppression du `password` côté client.  
+
+
+
 # 5. Bilan et Limites
 
 [D'après vous, est-ce que la sécurisation mise en place est suffisante? Pourquoi? Quelles sont les limites ? Et les améliorations à envisager ?]
+
+#### **Points forts** :
+- **Authentification** : JWT sécurisés et routes protégées.  
+- **Confidentialité** : Mots de passe chiffrés et cachés côté client.  
+
+#### **Limites critiques** :
+1. **Secrets en clair** :  
+   - `MONGO_URI` et `JWT_SECRET` exposés (solution : on pourrait utiliser AWS Secrets Manager ou équivalent).  
+2. **Validation des entrées** :  
+   - Absence de sanitization des requêtes API (risque d'injection NoSQL).  
+
+#### **Améliorations à venir suggéré par chatGpt ** :
+- **Backend** :  
+  - Ajouter `express-validator` pour valider `req.body.email`/`req.body.password`.  
+  - Mettre en place une rotation des clés JWT.  
+- **DevOps** :  
+  - Chiffrer les variables sensibles avec Docker Secrets ou Kubernetes Vault.  
 
 
 
