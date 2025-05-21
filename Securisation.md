@@ -28,22 +28,55 @@ ASPECTS LEGAUX
 - la DB
 - et le serveur. ]
 
+
+### Authentification
+| **Élément**               | **Protection (C.I.D)** | **Risques principaux**                                                                 |
+|---------------------------|----------------------|-------------------------------------------------------------------------------------|
+| **État d'authentification** (`isAuthenticated`) | Intégrité | Falsification via manipulation manuelle (ex: modification des cookies/localStorage). |
+| **Données utilisateur** (`user`) | Confidentialité | Accès non autorisé si le store est exposé à des scripts tiers (XSS).               |
+| **Tokens/JWT**            | Confidentialité      | Stockage côté client uniquement via cookie `HttpOnly` (bonne pratique).             |
+
+---
+
+
 ## 1.2 Risques
 
 [Pour chaque élément, indiquez : 
   - quelles menaces risquent de l'impacter, 
   - avec quelle probabilité 
   - et quel impact de l'attaque qui résulterait de cette menace.  
-
 Classez ces menaces en fonction du risque.]
+
+### Authentification
+
+| **Menace**                | **Probabilité** | **Impact** | **Contre-mesure implémentée**                          | **Améliorations possibles** |
+|--------------------------|--------------|----------|-----------------------------------------------------|---------------------------|
+| **Vol de session**       | Moyenne       | Élevé    | Cookies `HttpOnly` (bloque XSS).                     | Ajouter un délai d'inactivité pour déconnecter l'utilisateur. |
+| **Falsification d'état** | Faible        | Critique | Vérification côté serveur via `/checkAuth`.          | Chiffrement des données sensibles dans le store (ex: email). |
+| **Fuites de données**    | Moyenne       | Moyen    | Pas de stockage de mots de passe côté front.         | Supprimer les données du store au `logout`. |
 
 ## 1.3 Contre-mesures
 
 [Pour chaque menace identifiée plus haut, quelle(s) contre-mesure(s) pourrait-on mettre en place?  Indiquez si vous l'avez implémentée ou non, et si oui : comment?  Décrivez brièvement les configurations mises en place.]
 
+### Authentification
+
+- **Cookies sécurisés** :  
+  Les JWT ne sont accessibles que via `axios.defaults.withCredentials = true` (cookie `HttpOnly`), ce qui bloque les attaques XSS classiques.
+  
+- **Gestion d'erreur** :  
+  Les erreurs API sont capturées et affichées sans exposer de détails techniques (ex: `error.response.data.message`).
+
+- **Protection des routes** :  
+  Le store est utilisé par `ProtectedRoute` pour vérifier `isAuthenticated` et `user.isVerified`.
+
+---
+
+
 ## 1.4 Suivi de la sécurisation
 
 [Au quotidien, comment s'assurer que l'application n'est pas compromise?  Où trouver des informations (logs, monitoring, ...) Qui s'occuperait potentiellement de la surveillance et de la maintenance? Quel est votre interprétation des résultats et quelles mesures ont alors été mises en place ?]
+
 
 ## 1.5 Diagramme de flux de données
 
