@@ -160,5 +160,26 @@ toggleJoueurASupprimer | Cas extrême : entrée invalide (null) + simulateur d'e
 Hassan: [Rapport de Test](https://github.com/loyde07/RDI25/wiki/Test‐Unitaire-Epic-Register)
 ## 4.3 Etudiant 3
 
+Test pour la page Team.jsx 
+
+| Cas testé                                    | Entrée                                                        | Comportement attendu                                                                                   | Type             |
+|---------------------------------------------|---------------------------------------------------------------|------------------------------------------------------------------------------------------------------|------------------|
+| Rendu initial avec équipes et joueurs       | Liste équipes (avec/sans logo) + liste joueurs                | Affiche équipes dans carousel, logos ou images fallback, affiche joueurs de l’équipe sélectionnée     | Cas standard  |
+| Changement d’équipe au clic sur image carousel | Clic sur logo d’une équipe différente                         | Change équipe sélectionnée, affiche joueurs correspondants                                            | Interaction      |
+| Image fallback si logo équipe null           | Équipe sans logo                                              | Affiche image fallback `/val.png` dans le carousel                                                   | Cas extrême      |
+| Pas d’appel API joueurs si pas d’équipe      | Liste équipes vide                                           | Ne fait pas d’appel pour récupérer joueurs                                                          | Cas particulier  |
+| Erreur fetch équipes                          | Requête axios échoue                                         | Log une erreur personnalisée dans la console                                                         | Erreur           |
+| Ouverture modal joueur au clic bouton info   | Clic sur bouton info joueur                                  | Affiche modal avec détails complets du joueur                                                        | Interaction      |
+| Fermeture modal joueur au clic sur fermeture | Clic sur bouton "×" modal                                   | Ferme le modal                                                                                       | Interaction      |
+| Image fallback dans modal joueur si logo null| Joueur sans logo                                            | Affiche image fallback `/avatar.png` dans modal                                                     | Cas extrême      |
+| Changement d’équipe via bouton précédent      | Clic sur bouton "<"                                        | Affiche équipe précédente dans carousel                                                              | Interaction      |
+| Changement d’équipe via bouton suivant        | Clic sur bouton ">"                                        | Affiche équipe suivante dans carousel                                                                | Interaction      |
+| Affichage vide si équipe sans joueurs         | Équipe sans joueurs                                        | N’affiche pas de joueurs (liste vide)                                                                | Cas limite       |
+| Support API renvoyant directement un tableau | API renvoie tableau d’équipes sans wrapper                    | Affiche correctement les équipes                                                                     | Cas particulier  |
+| Gestion joueurs non tableau                    | `team.joueurs` est une string (pas un tableau)               | Ne crashe pas, modal info joueur absent ou affiché sans erreur                                       | Cas extrême      |
+| Pas de fetch joueurs si selectedTeamId vide  | `selectedTeamId` vide                                        | Un seul appel API équipes, aucun appel joueurs                                                        | Cas particulier  |
+| Aucune équipe disponible                       | Liste équipes vide                                         | Ne rend pas d’images d’équipes                                                                        | Cas limite       |
+
+
 ## 4.4 Etudiant 4
 
