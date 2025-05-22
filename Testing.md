@@ -160,10 +160,12 @@ toggleJoueurASupprimer | Cas extrême : entrée invalide (null) + simulateur d'e
 Hassan: [Rapport de Test](https://github.com/loyde07/RDI25/wiki/Test‐Unitaire-Epic-Register)
 ## 4.3 Etudiant 3
 
-Test pour la page Team.jsx 
+ ### Test pour la page Team.jsx 
+
+
 | Cas testé                                    | Entrée                                                        | Comportement attendu                                                                                   | Type             |
 |---------------------------------------------|---------------------------------------------------------------|------------------------------------------------------------------------------------------------------|------------------|
-| Rendu initial avec équipes et joueurs       | Liste équipes (avec/sans logo) + liste joueurs                | Affiche équipes dans carousel, logos ou images fallback, affiche joueurs de l’équipe sélectionnée     | Test de rendu    |
+| Rendu initial avec équipes et joueurs       | Liste équipes (avec/sans logo) + liste joueurs                | Affiche équipes dans carousel, logos ou images fallback, affiche joueurs de l’équipe sélectionnée     | Cas Standard   |
 | Changement d’équipe au clic sur image carousel | Clic sur logo d’une équipe différente                         | Change équipe sélectionnée, affiche joueurs correspondants                                            | Interaction      |
 | Image fallback si logo équipe null           | Équipe sans logo                                              | Affiche image fallback `/val.png` dans le carousel                                                   | Cas extrême      |
 | Pas d’appel API joueurs si pas d’équipe      | Liste équipes vide                                           | Ne fait pas d’appel pour récupérer joueurs                                                          | Cas particulier  |
@@ -199,6 +201,18 @@ Test pour la page Team.jsx
 | Gestion joueurs non tableau                          | `team.joueurs` n’est pas un tableau                                 | Pas de crash, modal info joueur absent ou affiché sans erreurs                              | Cas extrême (données malformées)             |
 | Pas de fetch joueurs si selectedTeamId vide             | selectedTeamId vide                                                           | Un seul appel API pour équipes, pas de fetch joueurs                                  | Cas particulier (absence sélection)         |
 | Aucune équipe disponible                                 | Liste équipes vide                                                              | Ne rend pas d’images d’équipes                                                   | Cas limite (pas de données)              |
+
+### Test coverage
+
+![Capture d'écran 2025-05-22 024459](https://github.com/user-attachments/assets/416ef8f3-3934-4968-b464-f02ca785b494)
+
+**outils de test utilisé **
+
+- jsdom
+
+- React Testing Library
+
+- Vitest
 
 
 ## 4.4 Etudiant 4
