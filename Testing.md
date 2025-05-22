@@ -161,8 +161,7 @@ Hassan: [Rapport de Test](https://github.com/loyde07/RDI25/wiki/Test‐Unitaire-
 ## 4.3 Etudiant 3
 
 Test pour la page Team.jsx 
-
-|| Cas testé                                    | Entrée                                                        | Comportement attendu                                                                                   | Type             |
+| Cas testé                                    | Entrée                                                        | Comportement attendu                                                                                   | Type             |
 |---------------------------------------------|---------------------------------------------------------------|------------------------------------------------------------------------------------------------------|------------------|
 | Rendu initial avec équipes et joueurs       | Liste équipes (avec/sans logo) + liste joueurs                | Affiche équipes dans carousel, logos ou images fallback, affiche joueurs de l’équipe sélectionnée     | Test de rendu    |
 | Changement d’équipe au clic sur image carousel | Clic sur logo d’une équipe différente                         | Change équipe sélectionnée, affiche joueurs correspondants                                            | Interaction      |
@@ -179,6 +178,7 @@ Test pour la page Team.jsx
 | Gestion joueurs non tableau                    | `team.joueurs` est une string (pas un tableau)               | Ne crashe pas, modal info joueur absent ou affiché sans erreur                                       | Cas extrême      |
 | Pas de fetch joueurs si selectedTeamId vide  | `selectedTeamId` vide                                        | Un seul appel API équipes, aucun appel joueurs                                                        | Cas particulier  |
 | Aucune équipe disponible                       | Liste équipes vide                                         | Ne rend pas d’images d’équipes                                                                        | Cas limite       |
+
 
 | Cas testé                                              | Entrée / Conditions                                                                 | Comportement attendu                                                               | Type                    |
 |-------------------------------------------------------|------------------------------------------------------------------------------------|------------------------------------------------------------------------------------|-------------------------|
