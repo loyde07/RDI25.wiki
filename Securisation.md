@@ -37,6 +37,13 @@ ASPECTS LEGAUX
 | **Variables d'environnement** | Confidentialité | `.env` protégé (mais `JWT_SECRET` et credentials MongoDB exposés dans le code partagé). |
 
 
+Élément | Protection (C.I.D) | Explications
+-- | -- | --
+Rôles et permissions | Confidentialité, Intégrité | Accès restreint selon le rôle (admin, capitaine), empêche les modifications non autorisées.
+Endpoints API sensibles | Confidentialité | Adresse IP et port backend masqués via variable d'environnement.
+
+
+
 ---
 
 
@@ -70,6 +77,14 @@ Classez ces menaces en fonction du risque.]
 | **Injection NoSQL**     | Validation des entrées (manquante dans l'exemple)                              | Non          | À ajouter avec `express-validator`. |
 | **Fuites de `.env`**    | Fichier `.env` dans `.gitignore`                                               | Oui          | Mais clés partagées en clair dans le code (risque élevé). |
 | **Accès non autorisé**  | `ProtectedRoute` + vérification `isAuthenticated` et `isVerified`              | Oui          | Redirection vers `/login` ou `/verifyEmail`. |
+
+
+
+Menace | Contre-mesure | Implémenté ? | Détails
+-- | -- | -- | --
+Accès illégitime aux fonctions réservées | Vérification des rôles (isAdmin, isCaptain) avant action critique | Oui | Middleware côté backend qui bloque les actions sensibles (ex. suppression équipe) selon rôle utilisateur.
+Scan d'API ou attaque directe sur IP/port VPS | Utilisation de variable d'environnement pour cacher les endpoints sensibles | Oui | Les URLs des API ne sont pas exposées en dur dans le frontend.
+
 
 - **Cookies sécurisés** :  
   Les JWT ne sont accessibles que via `axios.defaults.withCredentials = true` (cookie `HttpOnly`), ce qui bloque les attaques XSS classiques.
@@ -109,6 +124,11 @@ Classez ces menaces en fonction du risque.]
   - **Gestion d'erreur** :  
   Les erreurs API sont capturées et affichées sans exposer de détails techniques (ex: `error.response.data.message`).
 
+ - Gestion des permissions :
+Middleware personnalisé vérifie les rôles avant d’autoriser certaines actions (isAdmin, isCaptain, etc.), ce qui réduit les risques de manipulation de données par un utilisateur non autorisé.
+
+ - Protection des routes API :
+Les URLs et ports du backend ne sont pas exposés en dur. Utilisation de variables d’environnement pour éviter toute fuite d’informations techniques sur l’infrastructure (ex. IP VPS).
 
 
 
@@ -153,6 +173,7 @@ Classez ces menaces en fonction du risque.]
 #### **Points forts** :
 - **Authentification** : JWT sécurisés et routes protégées.  
 - **Confidentialité** : Mots de passe chiffrés et cachés côté client.  
+- Contrôle d'accès basé sur les rôles : implémentation d'une logique fine pour restreindre certaines actions (modification de données, accès admin) selon les rôles des utilisateurs (admin, capitaine).
 
 #### **Limites critiques** :
 1. **Secrets en clair** :  
@@ -166,7 +187,7 @@ Classez ces menaces en fonction du risque.]
   - Mettre en place une rotation des clés JWT.  
 - **DevOps** :  
   - Chiffrer les variables sensibles avec Docker Secrets ou Kubernetes Vault.  
-
+- Audit des rôles : ajouter des logs pour tracer qui a effectué quelles actions (utile pour post-mortem en cas de faille ou erreur humaine).
 
 
 
