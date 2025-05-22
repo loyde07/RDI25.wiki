@@ -160,6 +160,8 @@ toggleJoueurASupprimer | Cas extrême : entrée invalide (null) + simulateur d'e
 Hassan: [Rapport de Test](https://github.com/loyde07/RDI25/wiki/Test‐Unitaire-Epic-Register)
 ## 4.3 Etudiant 3
 
+(Loyde)
+
  ### Test pour la page Team.jsx 
 
 
@@ -206,7 +208,7 @@ Hassan: [Rapport de Test](https://github.com/loyde07/RDI25/wiki/Test‐Unitaire-
 
 ![Capture d'écran 2025-05-22 024459](https://github.com/user-attachments/assets/416ef8f3-3934-4968-b464-f02ca785b494)
 
-**outils de test utilisé **
+**outils de test utilisé**
 
 - jsdom
 
