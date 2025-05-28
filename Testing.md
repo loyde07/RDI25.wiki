@@ -219,10 +219,8 @@ Hassan: [Rapport de Test](https://github.com/loyde07/RDI25/wiki/Test‐Unitaire-
 lien : [lien de la page test](https://github.com/loyde07/RDI25/blob/test-team/web_frontend/src/pages/team.test.jsx)
 
 ## 4.4 Etudiant 4
-### coverage:
+Marie.
+Les tests ne fonctionne pas 
 
-Test du fronted 
+<img width="547" alt="image" src="https://github.com/user-attachments/assets/66448037-95ef-4ac7-be57-7a444b759202" />
 
-<img width="533" alt="image" src="https://github.com/user-attachments/assets/ba5158c3-16ff-4ffd-91f9-eb36037b1e43" />
-
-image expliquer par chatgpt parce que ca fonctionne pas dans visual 
