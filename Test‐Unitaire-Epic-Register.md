@@ -15,8 +15,8 @@ Pour l'écriture des tests, la librairie `React Testing Library`, pour créer de
 ## Rapport  de tests
 ### 1. Nombre de tests exécutés
 
-Au total, **112 tests uitaires** ont été exécutés avec succès sur trois fichier de test:
-- [LoginPage.test.jsx](web_frontend/src/pages/LoginPage.test.jsx) : 6 tests    
+Au total, **112 tests unitaires** ont été exécutés avec succès sur trois fichier de test:
+- [LoginPage.test.jsx](https://github.com/loyde07/RDI25/blob/tests/register/web_frontend/src/pages/LoginPage.test.jsx) : 6 tests    
 - [LoginPage.test.jsx](https://github.com/loyde07/RDI25/blob/tests/register/web_frontend/src/pages/SignUpPage.test.jsx) : 21 tests
 - [EditProfilePage.jsx](https://github.com/loyde07/RDI25/blob/tests/register/web_frontend/src/pages/EditProfile.test.jsx) : 85 tests
 
