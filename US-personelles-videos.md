@@ -20,5 +20,7 @@ Elle doit contenir dans cet ordre :
 # 1. Liens vers les vidéos personnelles
 
 [video demo brève US-PERSO Raisa](https://youtu.be/UmCJOQ0KPoY)
+[video demo complète US-PERSO Raisa](https://youtu.be/eLV6FOkfHm8)
 [Video demo US-PERSO Hassan](https://youtu.be/KO1VhCqbbTM)
+
 [Vidéo démo US-PERSO de Loyde](https://youtu.be/WFLgQPg10Rw)
