@@ -20,7 +20,7 @@ L'inscription ce fait par un seul membre de l'équipe, il enregistre le nom de s
 
 ## Technologies choisies
 
-* Backend : FireBase, MangoDB, Node.js
+* Backend : express, MangoDB, Node.js
 * Frontend : React.js
 
 
