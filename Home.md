@@ -26,7 +26,7 @@ L'inscription ce fait par un seul membre de l'équipe, il enregistre le nom de s
 
 ## Site du projet
 
-[Accès au site du projet](https://url_to_fill)
+[Accès au site du projet](https://lan-party-ephec.linadu.live)
 
 
 ## Liens vers les outils
