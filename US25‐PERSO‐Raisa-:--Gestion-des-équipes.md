@@ -49,20 +49,5 @@ L'équipe sélectionnée est mise à jour (ou supprimée) en base de données av
 - US23 : En tant que admin, je veux pouvoir supprimer ou mettre à jour une équipe
 
 
-### gestion temps
-
-<!--StartFragment--><html><head></head><body>
-Activité | Heures estimées
--- | --
-Mise en place du backend Express + MongoDB | 6–10 h
-Modélisation Mongoose & logique API REST | 8–12 h
-Authentification + gestion des rôles | 4–6 h
-Upload et affichage des images (Multer + URL) | 4–6 h
-Frontend React (pages, formulaires, logique) | 12–20 h
-Gestion conditionnelle par rôle (admin, etc.) | 3–5 h
-Gestion des états (Zustand, hooks, etc.) | 3–5 h
-Animation & UI (Framer Motion, Tailwind) | 4–6 h
-Tests, debugging, retours d’erreur | 6–10 h
-Questions, recherche, documentation, essais | 5–8 h
 
 
